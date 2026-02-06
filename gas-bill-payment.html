@@ -1,0 +1,530 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="wiGas=device-wiGas, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Pay your electricity bills instantly with Kepto Fintech using BBPS. Secure, real-time, and available 24x7."
+    />
+    <title>Gas Bill Payment - Kepto Fintech</title>
+
+    <link rel="apple-touch-icon" href="./assets/apple-touch-icon.jpg" />
+    <link rel="shortcut icon" href="assets/fav_icon.png" type="image/x-icon" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css"
+      integrity="sha512-XcIsjKMcuVe0Ucj/xgIXQnytNwBttJbNjltBV18IOnru2lDPe9KRRyvCXw6Y5H415vbBLRm8+q6fmLUU7DfO6Q=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+
+  <body class="bg-black text-white font-[Poppins]">
+    <section
+      id="nav"
+      class="py-4 border-b-[.5px] border-b-neutral-800 bg-black/50 backdrop-blur-md sticky top-0 z-50"
+    >
+      <nav class="md:max-w-[86%] mx-auto px-4 lg:px-0 bg-transparent">
+        <div class="flex justify-between items-center">
+          <!-- LEFT : LOGO + DESKTOP MENU -->
+
+          <div class="flex items-center space-x-4 font-base">
+            <a class="flex items-center group" href="../">
+              <img
+                class="w-10 lg:w-12 mr-1 transition-transform group-hover:scale-105"
+                src="../assets/KF-logo.jpg"
+                alt="Kepto Brand Logo"
+                onerror="this.style.display = 'none'"
+              />
+              <span
+                class="relative pr-6 text-xl mb-3 lg:text-2xl font-bold leading-tight"
+              >
+                KEPTO<br /><span
+                  class="absolute top-[75%] text-sm tracking-widest text-neutral-400 group-hover:text-lime-300 transition-colors"
+                  >FINTECH</span
+                >
+              </span>
+            </a>
+
+            <!-- DESKTOP MENU -->
+            <ul class="hidden lg:flex items-center space-x-8 ml-8">
+              <li>
+                <a
+                  class="hover:text-lime-300 duration-300 text-sm font-medium tracking-wide"
+                  href="../"
+                  >Home
+                </a>
+              </li>
+              <li>
+                <a
+                  class="hover:text-lime-300 duration-300 text-sm font-medium tracking-wide"
+                  href="./about-us.html"
+                  >About Us
+                </a>
+              </li>
+              <li>
+                <a
+                  class="hover:text-lime-300 duration-300 text-sm font-medium tracking-wide"
+                  href="./services.html"
+                  >Services
+                </a>
+              </li>
+              <li>
+                <a
+                  class="hover:text-lime-300 duration-300 text-sm font-medium tracking-wide"
+                  href="./terms-conditions.html"
+                  >Terms & Conditions
+                </a>
+              </li>
+
+              <!-- DROPDOWN MENU ITEM -->
+              <li class="relative group">
+                <a
+                  class="hover:text-lime-300 duration-300 cursor-pointer flex items-center gap-1 text-sm font-medium tracking-wide"
+                >
+                  Policies
+                  <i
+                    class="ri-arrow-down-s-fill transition-transform duration-300 group-hover:rotate-180"
+                  ></i>
+                </a>
+
+                <!-- DROPDOWN CONTENT -->
+                <!-- 'pt-4' creates an invisible bridge so mouse doesn't disconnect -->
+                <div
+                  class="absolute left-0 top-full pt-4 w-56 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 transform translate-y-2 group-hover:translate-y-0"
+                >
+                  <div
+                    class="bg-neutral-900/95 backdrop-blur-xl border border-neutral-800 rounded-xl shadow-2xl overflow-hidden flex flex-col p-1"
+                  >
+                    <a
+                      href="./privacy-policy.html"
+                      class="px-4 py-3 text-sm text-neutral-300 hover:text-lime-300 hover:bg-white/5 rounded-lg transition-colors flex items-center justify-between group/item"
+                    >
+                      Privacy Policy
+                      <i
+                        class="ri-arrow-right-s-line opacity-0 -translate-x-2 group-hover/item:opacity-100 group-hover/item:translate-x-0 transition-all text-lime-300"
+                      ></i>
+                    </a>
+
+                    <a
+                      href="./refund-cancellation-policy.html"
+                      class="px-4 py-3 text-sm text-neutral-300 hover:text-lime-300 hover:bg-white/5 rounded-lg transition-colors flex items-center justify-between group/item"
+                    >
+                      Refund & Cancellation Policy
+                      <i
+                        class="ri-arrow-right-s-line opacity-0 -translate-x-2 group-hover/item:opacity-100 group-hover/item:translate-x-0 transition-all text-lime-300"
+                      ></i>
+                    </a>
+                    <a
+                      href="./payment-policy.html"
+                      class="px-4 py-3 text-sm text-neutral-300 hover:text-lime-300 hover:bg-white/5 rounded-lg transition-colors flex items-center justify-between group/item"
+                    >
+                      Payment Policy
+                      <i
+                        class="ri-arrow-right-s-line opacity-0 -translate-x-2 group-hover/item:opacity-100 group-hover/item:translate-x-0 transition-all text-lime-300"
+                      ></i>
+                    </a>
+                    <a
+                      href="./aml-cft-policy.html"
+                      class="px-4 py-3 text-sm text-neutral-300 hover:text-lime-300 hover:bg-white/5 rounded-lg transition-colors flex items-center justify-between group/item"
+                    >
+                      AML & CFT Policy
+                      <i
+                        class="ri-arrow-right-s-line opacity-0 -translate-x-2 group-hover/item:opacity-100 group-hover/item:translate-x-0 transition-all text-lime-300"
+                      ></i>
+                    </a>
+                    <a
+                      href="./data-security-compliance-policy.html"
+                      class="px-4 py-3 text-sm text-neutral-300 hover:text-lime-300 hover:bg-white/5 rounded-lg transition-colors flex items-center justify-between group/item"
+                    >
+                      Data Security & Compliance Policy
+                      <i
+                        class="ri-arrow-right-s-line opacity-0 -translate-x-2 group-hover/item:opacity-100 group-hover/item:translate-x-0 transition-all text-lime-300"
+                      ></i>
+                    </a>
+                    <a
+                      href="./kyc-policy.html"
+                      class="px-4 py-3 text-sm text-neutral-300 hover:text-lime-300 hover:bg-white/5 rounded-lg transition-colors flex items-center justify-between group/item"
+                    >
+                      KYC (Know Your Customer) Policy
+
+                      <i
+                        class="ri-arrow-right-s-line opacity-0 -translate-x-2 group-hover/item:opacity-100 group-hover/item:translate-x-0 transition-all text-lime-300"
+                      ></i>
+                    </a>
+                    <a
+                      href="./grievance-redressal-policy.html"
+                      class="px-4 py-3 text-sm text-neutral-300 hover:text-lime-300 hover:bg-white/5 rounded-lg transition-colors flex items-center justify-between group/item"
+                    >
+                      Grievance Redressal Policy
+
+                      <i
+                        class="ri-arrow-right-s-line opacity-0 -translate-x-2 group-hover/item:opacity-100 group-hover/item:translate-x-0 transition-all text-lime-300"
+                      ></i>
+                    </a>
+                  </div>
+                </div>
+              </li>
+
+              <li>
+                <a
+                  class="bg-white text-black px-5 py-2 rounded-full font-semibold hover:bg-lime-300 hover:scale-105 transition-all duration-300 text-sm"
+                  href="./contact-us.html"
+                  >Contact Us
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- RIGHT : BUTTON + MOBILE MENU ICON -->
+          <div class="flex items-center">
+            <!-- MOBILE MENU ICON -->
+            <button id="menuBtn" class="text-3xl lg:hidden ml-4 text-white">
+              <i class="ri-menu-fold-fill"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- MOBILE DROPDOWN MENU -->
+        <div
+          id="mobileMenu"
+          class="hidden flex-col space-y-4 lg:hidden py-6 pl-4 border-t border-neutral-800 mt-4 bg-neutral-900/50 rounded-b-xl"
+        >
+          <a href="../index.html" class="block hover:text-lime-300">Home</a>
+          <a href="./about-us.html" class="block hover:text-lime-300"
+            >About Us</a
+          >
+          <a href="./services.html" class="block hover:text-lime-300"
+            >Services</a
+          >
+          <a href="./terms-conditions.html" class="block hover:text-lime-300"
+            >Terms & Conditions</a
+          >
+
+          <!-- Mobile Submenu -->
+          <div class="space-y-2">
+            <div class="text-neutral-400 text-sm uppercase tracking-wider mb-2">
+              Policies
+            </div>
+            <a
+              href="./privacy-policy.html"
+              class="block pl-4 text-sm text-neutral-300 hover:text-lime-300 border-l border-neutral-700"
+              >Privacy Policy</a
+            >
+            <a
+              href="./refund-cancellation-policy.html"
+              class="block pl-4 text-sm text-neutral-300 hover:text-lime-300 border-l border-neutral-700"
+              >Refund & Cancellation Policy</a
+            >
+            <a
+              href="./payment-policy.html"
+              class="block pl-4 text-sm text-neutral-300 hover:text-lime-300 border-l border-neutral-700"
+              >Payment Policy</a
+            >
+            <a
+              href="./amf-cft-policy.html"
+              class="block pl-4 text-sm text-neutral-300 hover:text-lime-300 border-l border-neutral-700"
+              >AML & CFT Policy</a
+            >
+            <a
+              href="./data-security-compliance-policy.html"
+              class="block pl-4 text-sm text-neutral-300 hover:text-lime-300 border-l border-neutral-700"
+              >Date Security & Compliance Policy</a
+            >
+            <a
+              href="./amf-cft-policy.html"
+              class="block pl-4 text-sm text-neutral-300 hover:text-lime-300 border-l border-neutral-700"
+              >AML & CFT Policy</a
+            >
+            <a
+              href="./kyc-policy.html"
+              class="block pl-4 text-sm text-neutral-300 hover:text-lime-300 border-l border-neutral-700"
+              >KYC (Know Your Customer) Policy</a
+            >
+            <a
+              href="./grievance-redressal-policy.html"
+              class="block pl-4 text-sm text-neutral-300 hover:text-lime-300 border-l border-neutral-700"
+              >Grievance Redressal Policy</a
+            >
+          </div>
+
+          <a href="./contact-us.html" class="block hover:text-lime-300"
+            >Contact Us</a
+          >
+        </div>
+      </nav>
+    </section>
+    <!-- MAIN SECTION -->
+    <section class="py-20">
+      <div class="max-w-[86%] mx-auto px-4">
+        <div
+          class="bg-neutral-900/60 backdrop-blur-2xl border border-white/10 rounded-[2.5rem] shadow-2xl p-10 md:p-16"
+        >
+          <!-- Header -->
+          <h1 class="text-4xl md:text-5xl font-semibold mb-6">
+            <span class="text-white">Gas </span>
+            <span class="text-lime-300">Bill Payment</span>
+          </h1>
+
+          <p class="text-neutral-300 max-w-3xl leading-relaxed">
+            With Kepto Fintech, you can pay your gas bill
+            <span class="text-lime-300 font-medium"
+              >easily, securely, and on time</span
+            >. Our service provides a
+            <span class="text-lime-300 font-medium"
+              >fast, reliable, and transparent</span
+            >
+            gas bill payment experience.
+          </p>
+
+          <!-- FEATURES -->
+          <h2 class="text-lime-300 text-xl font-semibold mt-14 mb-6">
+            Available Features
+          </h2>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div class="feature-card">
+              Support for all major Gas Service Providers
+            </div>
+            <div class="feature-card">
+              Instant bill fetch using Customer / Consumer ID
+            </div>
+            <div class="feature-card border-lime-300">
+              Real-time payment confirmation
+            </div>
+            <div class="feature-card">24×7 availability</div>
+            <div class="feature-card">Secure & encrypted transactions</div>
+            <div class="feature-card">Digital receipt & payment history</div>
+          </div>
+
+          <!-- HOW IT WORKS -->
+          <h2 class="text-lime-300 text-xl font-semibold mt-16 mb-6">
+            How it works
+          </h2>
+
+          <ol class="space-y-3 text-neutral-300 list-decimal list-inside">
+            <li>Select the Gas Service Provider</li>
+            <li>Enter the Customer / Consumer ID</li>
+            <li>Check the bill details</li>
+            <li>Confirm the payment</li>
+          </ol>
+
+          <!-- CONFIRMATION -->
+          <p class="mt-10 text-neutral-300">
+            You will receive a
+            <span class="text-lime-300 font-medium"
+              >successful confirmation</span
+            >
+            immediately after the payment.
+          </p>
+        </div>
+      </div>
+    </section>
+    <!-- Footer -->
+    <section class="md:pt-6 rounded-2xl bg-black">
+      <div class="md:max-w-[86%] mx-auto px-4 py-10">
+        <!-- Outer Black Wrapper (already chosen by you) -->
+
+        <!-- Glassmorphism Inner Footer -->
+        <div
+          class="backdrop-blur-xl bg-white/10 border border-white/10 rounded-3xl p-10 md:flex justify-between"
+        >
+          <!-- LEFT SIDE — Links -->
+          <div class="space-y-6">
+            <div>
+              <h3 class="text-white text-xl font-semibold mb-3">Company</h3>
+              <ul class="space-y-2 text-gray-300">
+                <li>
+                  <a
+                    href="./about-us.html"
+                    class="hover:text-lime-300 transition"
+                    aria-label="Read more about Kepto Fintech company"
+                    >About Us</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="./services.html"
+                    class="hover:text-lime-300 transition"
+                    aria-label="Read more about Kepto Fintech company"
+                    >Services</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="./terms-conditions.html"
+                    class="hover:text-lime-300 transition"
+                    aria-label="Read more about Kepto Fintech company Terms and Conditions"
+                    >Terms & Conditions</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="./privacy-policy.html"
+                    class="hover:text-lime-300 transition"
+                    aria-label="Read more about Kepto Fintech company Privacy Policies"
+                    >Privacy Policy</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="./contact-us.html"
+                    class="hover:text-lime-300 transition"
+                    aria-label="Reach us via"
+                    >Contact Us</a
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="mt-10 md:mt-0">
+            <h3 class="text-white text-xl font-semibold mb-3">Services</h3>
+            <ul class="space-y-2 text-gray-300">
+              <li>
+                <a
+                  href="./electricity-bill-payment.html"
+                  class="hover:text-lime-300 transition"
+                  aria-label="Check out Electricity payment Service"
+                  >Electricity Bill Payment</a
+                >
+              </li>
+              <li>
+                <a
+                  href="./rent-payment.html"
+                  class="hover:text-lime-300 transition"
+                  aria-label="Check out Rent payment Service"
+                  >Rent Payment</a
+                >
+              </li>
+              <li>
+                <a
+                  href="./dth-bill-payment.html"
+                  class="hover:text-lime-300 transition"
+                  aria-label="Check out Gas Bill Payment Service"
+                  >DTH Bill Payment</a
+                >
+              </li>
+              <li>
+                <a
+                  href="./gas-bill-payment.html"
+                  class="hover:text-lime-300 transition"
+                  aria-label="Check out Gas payment Service"
+                  >Gas Bill Payment</a
+                >
+              </li>
+              <li>
+                <a
+                  href="./credit-card-bill-payment.html"
+                  class="hover:text-lime-300 transition"
+                  aria-label="Check out Credit Card payment Service"
+                  >Credit Card Bill Payment</a
+                >
+              </li>
+              <li>
+                <a
+                  href="./broadband-bill-payment.html"
+                  class="hover:text-lime-300 transition"
+                  aria-label="Check out Broadband payment Service"
+                  >Broadband Bill Payment</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- RIGHT SIDE — Address -->
+          <div class="mt-10 md:mt-0 max-w-sm">
+            <h3 class="text-white text-xl font-semibold mb-3">Address</h3>
+            <p class="text-neutral-300">
+              306, Coral Group , Sahakar marg , Lal kothi ,<br />
+              Jaipur - 302017, Rajasthan
+
+              <a
+                href="https://goo.gl/maps/YOUR_MAP_ID_HERE"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="hover:text-lime-300 transition"
+              >
+              </a>
+            </p>
+
+            <!-- Social Icons -->
+            <div class="flex space-x-4 mt-6">
+              <a
+                href="https://www.linkedin.com/company/kepto-fintech"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkdIn"
+                class="flex items-center justify-center h-10 w-10 bg-white/10 hover:bg-lime-300 hover:text-black backdrop-blur transition"
+              >
+                <i class="ri-linkedin-fill text-xl"></i>
+              </a>
+              <a
+                href="https://www.x.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Twitter"
+                class="flex items-center justify-center h-10 w-10 bg-white/10 hover:bg-lime-300 hover:text-black backdrop-blur transition"
+              >
+                <i class="ri-twitter-x-fill text-xl"></i>
+              </a>
+              <a
+                href="https://www.facebook.com/profile.php?id=61584850254249&mibextid=wwXIfr&rdid=r9wFGU9UbibtsnWn&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F18Cxqm7Ueu%2F%3Fmibextid%3DwwXIfr#"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Facebook"
+                class="flex items-center justify-center h-10 w-10 bg-white/10 hover:bg-lime-300 hover:text-black backdrop-blur transition"
+              >
+                <i class="ri-facebook-fill text-xl"></i>
+              </a>
+
+              <a
+                href="https://www.instagram.com/keptofintech/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Instagram"
+                class="flex items-center justify-center h-10 w-10 bg-white/10 hover:bg-lime-300 hover:text-black backdrop-blur transition"
+              >
+                <i class="ri-instagram-fill text-xl"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- COPYRIGHT -->
+        <div id="year" class="text-gray-400 mt-6 text-sm">
+          © <span id="currentYear"></span> KeptoFintech™ Pvt. Ltd. All Rights
+          Reserved.
+        </div>
+      </div>
+    </section>
+
+    <!-- CARD STYLE -->
+    <style>
+      .feature-card {
+        background: rgba(255, 255, 255, 0.05);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        border-radius: 1.25rem;
+        padding: 1.5rem;
+        color: #e5e5e5;
+        transition: all 0.3s ease;
+      }
+      .feature-card:hover {
+        border-color: #a3e635;
+        transform: translateY(-4px);
+      }
+    </style>
+
+    <script src="script.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+  </body>
+</html>
