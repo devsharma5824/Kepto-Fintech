@@ -1,0 +1,1355 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Kepto is a secure digital payments platform to pay electricity, water, gas, broadband, DTH, and mobile bills instantly with a fast, seamless user experience."
+    />
+    <title>
+      Kepto Fintech – Secure Digital Payments, Bill Payments & Recharges
+    </title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css"
+    />
+    <link rel="apple-touch-icon" href="./assets/apple-touch-icon.jpg" />
+    <link rel="shortcut icon" href="assets/fav_icon.png" type="image/x-icon" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css"
+      integrity="sha512-XcIsjKMcuVe0Ucj/xgIXQnytNwBttJbNjltBV18IOnru2lDPe9KRRyvCXw6Y5H415vbBLRm8+q6fmLUU7DfO6Q=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Tailwind cdn -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link href="./style.css" rel="stylesheet" />
+
+    <!-- tsParticles for background particles -->
+    <script src="https://cdn.jsdelivr.net/npm/tsparticles@2/tsparticles.bundle.min.js"></script>
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <!-- Owl Carousel CSS -->
+
+    <!-- Owl Carousel JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+
+    <!-- Gsap -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  </head>
+  <body class="transition-opacity duration-700">
+    <!-- particles container (background) -->
+    <div id="tsparticles" class="fixed inset-0 z-1 pointer-events-none"></div>
+    <div class="fixed top-0 left-0 w-full h-[0.5px] z-[60] pointer-events-none">
+      <div
+        id="progressBar"
+        class="h-full bg-lime-300 origin-left scale-x-0"
+      ></div>
+    </div>
+
+    <!-- Navbar -->
+    <section
+      id="nav"
+      class="py-4 border-b-[.5px] border-b-neutral-800 bg-black/50 backdrop-blur-md sticky top-0 z-50"
+    >
+      <nav class="md:max-w-[86%] mx-auto px-4 lg:px-0 bg-transparent">
+        <div class="flex justify-between items-center">
+          <!-- LEFT : LOGO + DESKTOP MENU -->
+
+          <div class="flex items-center space-x-4 font-base">
+            <a class="flex items-center group" href="">
+              <img
+                class="w-10 lg:w-12 mr-1 transition-transform group-hover:scale-105"
+                src="./assets/KF-logo.jpg"
+                alt="Kepto Brand Logo"
+                onerror="this.style.display = 'none'"
+              />
+              <span
+                class="relative pr-6 text-xl mb-3 lg:text-2xl font-bold leading-tight"
+              >
+                KEPTO<br /><span
+                  class="absolute top-[75%] text-sm tracking-widest text-neutral-400 group-hover:text-lime-300 transition-colors"
+                  >FINTECH</span
+                >
+              </span>
+            </a>
+
+            <!-- DESKTOP MENU -->
+            <ul class="hidden lg:flex items-center space-x-8 ml-8">
+              <li>
+                <a
+                  class="hover:text-lime-300 duration-300 text-sm font-medium tracking-wide"
+                  href=""
+                  >Home
+                </a>
+              </li>
+              <li>
+                <a
+                  class="hover:text-lime-300 duration-300 text-sm font-medium tracking-wide"
+                  href="./about-us.html"
+                  >About Us
+                </a>
+              </li>
+              <li>
+                <a
+                  class="hover:text-lime-300 duration-300 text-sm font-medium tracking-wide"
+                  href="./services.html"
+                  >Services
+                </a>
+              </li>
+              <li>
+                <a
+                  class="hover:text-lime-300 duration-300 text-sm font-medium tracking-wide"
+                  href="./terms-conditions.html"
+                  >Terms & Conditions
+                </a>
+              </li>
+
+              <!-- DROPDOWN MENU ITEM -->
+              <li class="relative group">
+                <span
+                  class="hover:text-lime-300 duration-300 cursor-pointer flex items-center gap-1 text-sm font-medium tracking-wide"
+                >
+                  Policies
+                  <i
+                    class="ri-arrow-down-s-fill transition-transform duration-300 group-hover:rotate-180"
+                  ></i>
+                </span>
+
+                <!-- DROPDOWN CONTENT -->
+                <div
+                  class="absolute left-0 top-full pt-4 w-56 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 transform translate-y-2 group-hover:translate-y-0"
+                >
+                  <div
+                    class="bg-neutral-900/95 backdrop-blur-xl border border-neutral-800 rounded-xl shadow-2xl overflow-hidden flex flex-col p-1"
+                  >
+                    <a
+                      href="./privacy-policy.html"
+                      class="px-4 py-3 text-sm text-neutral-300 hover:text-lime-300 hover:bg-white/5 rounded-lg transition-colors flex items-center justify-between group/item"
+                    >
+                      Privacy Policy
+                      <i
+                        class="ri-arrow-right-s-line opacity-0 -translate-x-2 group-hover/item:opacity-100 group-hover/item:translate-x-0 transition-all text-lime-300"
+                      ></i>
+                    </a>
+
+                    <a
+                      href="./refund-cancellation-policy.html"
+                      class="px-4 py-3 text-sm text-neutral-300 hover:text-lime-300 hover:bg-white/5 rounded-lg transition-colors flex items-center justify-between group/item"
+                    >
+                      Refund & Cancellation Policy
+                      <i
+                        class="ri-arrow-right-s-line opacity-0 -translate-x-2 group-hover/item:opacity-100 group-hover/item:translate-x-0 transition-all text-lime-300"
+                      ></i>
+                    </a>
+                    <a
+                      href="./payment-policy.html"
+                      class="px-4 py-3 text-sm text-neutral-300 hover:text-lime-300 hover:bg-white/5 rounded-lg transition-colors flex items-center justify-between group/item"
+                    >
+                      Payment Policy
+                      <i
+                        class="ri-arrow-right-s-line opacity-0 -translate-x-2 group-hover/item:opacity-100 group-hover/item:translate-x-0 transition-all text-lime-300"
+                      ></i>
+                    </a>
+                    <a
+                      href="./aml-cft-policy.html"
+                      class="px-4 py-3 text-sm text-neutral-300 hover:text-lime-300 hover:bg-white/5 rounded-lg transition-colors flex items-center justify-between group/item"
+                    >
+                      AML & CFT Policy
+                      <i
+                        class="ri-arrow-right-s-line opacity-0 -translate-x-2 group-hover/item:opacity-100 group-hover/item:translate-x-0 transition-all text-lime-300"
+                      ></i>
+                    </a>
+                    <a
+                      href="./data-security-compliance-policy.html"
+                      class="px-4 py-3 text-sm text-neutral-300 hover:text-lime-300 hover:bg-white/5 rounded-lg transition-colors flex items-center justify-between group/item"
+                    >
+                      Data Security & Compliance Policy
+                      <i
+                        class="ri-arrow-right-s-line opacity-0 -translate-x-2 group-hover/item:opacity-100 group-hover/item:translate-x-0 transition-all text-lime-300"
+                      ></i>
+                    </a>
+                    <a
+                      href="./kyc-policy.html"
+                      class="px-4 py-3 text-sm text-neutral-300 hover:text-lime-300 hover:bg-white/5 rounded-lg transition-colors flex items-center justify-between group/item"
+                    >
+                      KYC (Know Your Customer) Policy
+
+                      <i
+                        class="ri-arrow-right-s-line opacity-0 -translate-x-2 group-hover/item:opacity-100 group-hover/item:translate-x-0 transition-all text-lime-300"
+                      ></i>
+                    </a>
+                    <a
+                      href="./grievance-redressal-policy.html"
+                      class="px-4 py-3 text-sm text-neutral-300 hover:text-lime-300 hover:bg-white/5 rounded-lg transition-colors flex items-center justify-between group/item"
+                    >
+                      Grievance Redressal Policy
+
+                      <i
+                        class="ri-arrow-right-s-line opacity-0 -translate-x-2 group-hover/item:opacity-100 group-hover/item:translate-x-0 transition-all text-lime-300"
+                      ></i>
+                    </a>
+                  </div>
+                </div>
+              </li>
+
+              <li>
+                <a
+                  class="bg-white text-black px-5 py-2 rounded-full font-semibold hover:bg-lime-300 hover:scale-105 transition-all duration-300 text-sm"
+                  href="./contact-us.html"
+                  >Contact Us
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- RIGHT : BUTTON + MOBILE MENU ICON -->
+          <div class="flex items-center">
+            <!-- MOBILE MENU ICON -->
+            <button id="menuBtn" class="text-3xl lg:hidden ml-4 text-white">
+              <i class="ri-menu-fold-fill"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- MOBILE DROPDOWN MENU -->
+        <div
+          id="mobileMenu"
+          class="hidden flex-col space-y-4 lg:hidden py-6 pl-4 border-t border-neutral-800 mt-4 bg-neutral-900/50 rounded-b-xl"
+        >
+          <a href="./about-us.html" class="block hover:text-lime-300"
+            >About Us</a
+          >
+          <a href="./services.html" class="block hover:text-lime-300"
+            >Services</a
+          >
+          <a href="./terms-conditions.html" class="block hover:text-lime-300"
+            >Terms & Conditions</a
+          >
+
+          <!-- Mobile Submenu -->
+          <div class="space-y-2">
+            <div class="text-neutral-400 text-sm uppercase tracking-wider mb-2">
+              Policies
+            </div>
+            <a
+              href="./privacy-policy.html"
+              class="block pl-4 text-sm text-neutral-300 hover:text-lime-300 border-l border-neutral-700"
+              >Privacy Policy</a
+            >
+            <a
+              href="./refund-cancellation-policy.html"
+              class="block pl-4 text-sm text-neutral-300 hover:text-lime-300 border-l border-neutral-700"
+              >Refund & Cancellation Policy</a
+            >
+            <a
+              href="./payment-policy.html"
+              class="block pl-4 text-sm text-neutral-300 hover:text-lime-300 border-l border-neutral-700"
+              >Payment Policy</a
+            >
+            <a
+              href="./amf-cft-policy.html"
+              class="block pl-4 text-sm text-neutral-300 hover:text-lime-300 border-l border-neutral-700"
+              >AML & CFT Policy</a
+            >
+            <a
+              href="./data-security-compliance-policy.html"
+              class="block pl-4 text-sm text-neutral-300 hover:text-lime-300 border-l border-neutral-700"
+              >Date Security & Compliance Policy</a
+            >
+            <a
+              href="./amf-cft-policy.html"
+              class="block pl-4 text-sm text-neutral-300 hover:text-lime-300 border-l border-neutral-700"
+              >AML & CFT Policy</a
+            >
+            <a
+              href="./kyc-policy.html"
+              class="block pl-4 text-sm text-neutral-300 hover:text-lime-300 border-l border-neutral-700"
+              >KYC (Know Your Customer) Policy</a
+            >
+            <a
+              href="./grievance-redressal-policy.html"
+              class="block pl-4 text-sm text-neutral-300 hover:text-lime-300 border-l border-neutral-700"
+              >Grievance Redressal Policy</a
+            >
+          </div>
+        </div>
+      </nav>
+    </section>
+    <!-- MAIN -->
+    <!-- HERO SECTION -->
+    <section class="relative pt-14 lg:pt-20 overflow-hidden">
+      <!-- FULLSCREEN BACKGROUND VIDEO -->
+      <div class="absolute inset-0 w-full h-full z-0">
+        <video
+          class="w-full h-full object-cover"
+          autoplay
+          loop
+          muted
+          playsinline
+          preload="auto"
+          fetchpriority="high"
+        >
+          controlslist="nodownload noremoteplayback" x-webkit-airplay="deny"
+          tabindex="-1" >
+          <source
+            src="./assets/bg-vid.mp4"
+            type="video/mp4"
+            fetchpriority="high"
+          />
+        </video>
+
+        <!-- DARK OVERLAY -->
+        <div class="absolute inset-0 bg-black/60"></div>
+      </div>
+
+      <!-- CONTENT -->
+      <div class="relative md:max-w-[86%] mx-auto px-4 lg:px-0 z-10 md:py-16">
+        <div class="lg:w-1/2 text-center lg:text-start py-14">
+          <!-- HEADING (Secondary LCP Candidate) -->
+          <h1
+            class="text-3xl md:text-5xl xl:text-6xl font-base reveal-heading overflow-hidden"
+          >
+            <span>Where Every </span><br />
+            <span>Transaction Creates </span>
+            <span class="text-lime-300">Opportunity.</span>
+          </h1>
+
+          <hr class="mt-8 h-[0.5px] bg-neutral-500 border-0" />
+
+          <!-- STATS -->
+          <div class="flex pt-8">
+            <div class="">
+              <p class="font-base leading-loose opacity-65">
+                In the fast-paced financial world, we know that a seamless
+                transaction creates opportunity for growth. Modern businesses
+                demand speed, Security and Simplicity in payments — and we're
+                here to provide it all.
+              </p>
+            </div>
+          </div>
+
+          <div
+            class="mt-10 px-6 py-5 rounded-xl bg-white/5 backdrop-blur-md border border-white/20 text-center md:text-left shadow-lg"
+          >
+            <p class="text-gray-200 font-medium leading-relaxed">
+              We build secure, modern payment solutions that empower businesses
+              and individuals every day.
+            </p>
+
+            <div class="flex items-center mt-5">
+              <a
+                href="./contact-us.html"
+                class="inline-flex items-center gap-2 px-4 py-2 bg-white/20 border border-white/30 text-white font-semibold rounded-xl backdrop-blur-md hover:bg-white/30 transition"
+              >
+                Connect Us
+                <i class="ri-arrow-right-line"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="md:py-12 rounded-2xl bg-black">
+      <div class="px-6 py-10 text-center md:text-left">
+        <!-- Title -->
+        <h2
+          class="text-3xl md:text-4xl xl:text-5xl font-base leading-tight text-center py-4 reveal-heading overflow-hidden"
+        >
+          <span>Powering</span>
+          <span> the</span>
+          <span> Future</span>
+          <span> of</span>
+          <span class="text-lime-300"> Digital</span>
+          <span class="text-lime-300"> Payments.</span>
+        </h2>
+
+        <p class="text-sm font-base opacity-65 text-center">
+          Experience secure, lightning-fast payment infrastructure designed for
+          <br />
+          modern businesses, startups, and financial innovators.
+        </p>
+
+        <div
+          class="flex flex-col md:flex-row justify-center items-center mt-6 md:max-w-[86%] mx-auto"
+        >
+          <div class="md:mt-10 lg:w-1/2 md:px-6 py-2 md:py-4 h-80">
+            <div
+              class="px-4 w-auto rounded-xl bg-white/5 backdrop-blur-md border border-white/20 text-center md:text-left shadow-lg"
+            >
+              <div class="flex items-center py-6 lg:py-10 px-2">
+                <p class="text-xl md:text-2xl lg:text-5xl">
+                  <i class="ri-info-card-line text-lime-300"></i
+                  ><span class="text-xl lg:text-5xl px-4 font-extralight"
+                    >|</span
+                  >
+                </p>
+                <div class="text-start">
+                  <p class="text-lg lg:text-4xl">5M+</p>
+                  <span class="text-sm">Transactions Daily</span>
+                </div>
+              </div>
+              <div class="flex items-center py-6 lg:py-10 px-2">
+                <p class="text-xl lg:text-5xl">
+                  <i class="ri-money-rupee-circle-line text-lime-300"></i
+                  ><span
+                    class="text-xl md:text-2xl lg:text-5xl px-4 font-extralight"
+                    >|</span
+                  >
+                </p>
+                <div class="text-start">
+                  <p class="text-lg lg:text-4xl">+2%</p>
+                  <span class="text-sm">Cashback </span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="md:mt-10 lg:w-1/2 md:px-6 py-2 md:py-3 h-80"
+          >
+            <img class="w-full h-full object-cover rounded-xl" src="assets/transaction.jpg" alt="Transaction" />
+          </div>
+        </div>
+      </div>
+    </section>
+    <hr
+      class="reveal-hr hidden md:block mx-auto md:max-w-[86%] rounded-2xl border border-lime-300 my-10"
+    />
+
+    <!-- Features section -->
+
+    <section class="md:py-12 rounded-2xl bg-black">
+      <div class="md:max-w-[86%] mx-auto px-4 py-10">
+        <!-- Section Heading -->
+        <h2
+          class="text-3xl md:text-4xl xl:text-5xl font-base leading-tight text-center py-4 reveal-heading overflow-hidden"
+        >
+          <span>Powerful </span>
+          <span>Features, </span>
+          <span class="text-lime-300">Built </span>
+          <span class="text-lime-300">For </span>
+          <span class="text-lime-300">You. </span>
+        </h2>
+
+        <p class="text-sm font-base opacity-65 text-center">
+          Everything you need, built intelligently
+        </p>
+
+        <!-- Cards Grid -->
+        <div
+          class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mt-10 lg:mt-16"
+        >
+          <!-- CARD 1 -->
+          <div
+            class="bg-white/5 backdrop-blur-xl border border-white/20 rounded-2xl p-6 shadow-lg hover:scale-[102%] transition-all duration-300 ease-in-out cursor-default"
+          >
+            <div class="flex items-center gap-5 py-4">
+              <i class="ri-refund-line text-lime-300 text-3xl"></i>
+              <h3 class="text-2xl font-semibold">Instant Payments</h3>
+            </div>
+            <hr class="my-4 text-neutral-500" />
+            <p class="opacity-70 text-sm py-4">
+              Process lightning-fast payments with secure next-gen
+              infrastructure built for scale.
+            </p>
+          </div>
+
+          <!-- CARD 2 -->
+          <div
+            class="bg-white/5 backdrop-blur-xl border border-white/20 rounded-2xl p-6 shadow-lg hover:scale-[102%] transition-all duration-300 ease-in-out cursor-default"
+          >
+            <div class="flex items-center gap-5 py-4">
+              <i class="ri-database-2-line text-lime-300 text-3xl"></i>
+              <h3 class="text-2xl font-semibold">BBPS-Enabled Platform</h3>
+            </div>
+            <hr class="my-4 text-neutral-500" />
+
+            <p class="opacity-70 text-sm py-4">
+              Secure payments backed by
+              <a
+                href="https://www.rbi.org.in/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-lime-300 hover:underline"
+                >RBI</a
+              >
+              and
+              <a
+                href="https://www.npci.org.in/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-lime-300 hover:underline"
+                >NPCI</a
+              >
+              infrastructure.
+            </p>
+          </div>
+
+          <!-- CARD 3 -->
+          <div
+            class="bg-white/5 backdrop-blur-xl border border-white/20 rounded-2xl p-6 shadow-lg hover:scale-[102%] transition-all duration-300 ease-in-out cursor-default"
+          >
+            <div class="flex items-center gap-5 py-4">
+              <i class="ri-folders-fill text-lime-300 text-3xl"></i>
+              <h3 class="text-2xl font-semibold">All-in-One Utility Hub</h3>
+            </div>
+            <hr class="my-4 text-neutral-500" />
+
+            <p class="opacity-70 text-sm py-4">
+              Pay all your bills from one convenient app.
+            </p>
+          </div>
+
+          <!-- CARD 4 -->
+          <div
+            class="bg-white/5 backdrop-blur-xl border border-white/20 rounded-2xl p-6 shadow-lg md:col-span-1 lg:col-span-1 hover:scale-[102%] transition-all duration-300 ease-in-out cursor-default"
+          >
+            <div class="flex items-center gap-5 py-4">
+              <i class="ri-wireless-charging-line text-lime-300 text-3xl"></i>
+              <h3 class="text-2xl font-semibold">Instant Confirmation</h3>
+            </div>
+            <hr class="my-4 text-neutral-500" />
+
+            <p class="opacity-70 text-sm py-4">
+              Real-time transaction updates and digital receipts.
+            </p>
+          </div>
+
+          <!-- CARD 5 -->
+          <div
+            class="bg-white/5 backdrop-blur-xl border border-white/20 rounded-2xl p-6 shadow-lg md:col-span-1 lg:col-span-1 hover:scale-[102%] transition-all duration-300 ease-in-out cursor-default"
+          >
+            <div class="flex items-center gap-5 py-4">
+              <i class="ri-verified-badge-fill text-lime-300 text-3xl"></i>
+              <h3 class="text-2xl font-semibold">Trusted by Users</h3>
+            </div>
+            <hr class="my-4 text-neutral-500" />
+
+            <p class="opacity-70 text-sm py-4">
+              Built with transparency, data privacy, and customer trust at its
+              core.
+            </p>
+          </div>
+          <!-- CARD-6 -->
+          <div
+            class="bg-white/5 backdrop-blur-xl border border-white/20 rounded-2xl p-6 shadow-lg md:col-span-1 lg:col-span-1 hover:scale-[102%] transition-all duration-300 ease-in-out cursor-default"
+          >
+            <div class="flex items-center gap-5 py-4">
+              <i class="ri-user-fill text-lime-300 text-3xl"></i>
+              <h3 class="text-2xl font-semibold">24×7 Support</h3>
+            </div>
+            <hr class="my-4 text-neutral-500" />
+
+            <p class="opacity-70 text-sm py-4">
+              Dedicated assistance for queries, payments, and refunds.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <hr
+      class="reveal-hr hidden md:block mx-auto md:max-w-[86%] rounded-2xl border border-lime-300 my-10"
+    />
+
+    <!-- ===== THE MAGIC SECTION ===== -->
+
+    <section class="md:py-12 rounded-2xl bg-black">
+      <div
+        id="magic"
+        class="md:max-w-[86%] mx-auto px-4 py-10 border-2 border-neutral-500 rounded-3xl bg-neutral-900"
+      >
+        <!-- Section Heading -->
+        <h2
+          class="text-3xl md:text-4xl xl:text-5xl font-base leading-tight text-center py-4 overflow-hidden magic-heading"
+        >
+          <span>Secure </span>
+          <span>Payments, </span>
+          <span class="text-lime-300">Instantly. </span>
+        </h2>
+
+        <p
+          class="text-sm font-base opacity-65 text-center magic-sub text-center mx-auto"
+        >
+          Everything you need, built intelligently
+        </p>
+
+        <div class="container mx-auto mt-10 lg:mt-16">
+          <div class="myCarousel2 owl-carousel owl-theme">
+            <!-- CARD 1 -->
+            <div class="rounded-2xl shadow-lg flex flex-col justify-start">
+              <img
+                class="img1 rounded-xl object-cover mb-4"
+                src="assets/magic-instant-payment.png"
+                alt="magic-instant-payment"
+              />
+              <h3 class="text-xl font-semibold text-lime-300 py-4">
+                Instant Payments
+              </h3>
+            </div>
+
+            <!-- CARD 2 -->
+            <div class="rounded-2xl shadow-lg flex flex-col justify-start">
+              <img
+                class="img1 rounded-xl object-cover mb-4"
+                src="assets/magic-bbps.png"
+                alt="magic-bbps"
+              />
+              <h3 class="text-xl font-semibold text-lime-300 py-4">
+                BBPS-Platform
+              </h3>
+            </div>
+
+            <!-- CARD 3 -->
+            <div class="rounded-2xl shadow-lg flex flex-col justify-start">
+              <img
+                class="rounded-xl img1 object-cover mb-4"
+                src="assets/magic-cashback.png"
+                alt="magic-cashback"
+              />
+              <h3 class="text-xl font-semibold text-lime-300 py-4">
+                Cashback Rewards
+              </h3>
+            </div>
+
+            <!-- CARD 4 -->
+            <div class="rounded-2xl shadow-lg flex flex-col justify-start">
+              <img
+                class="rounded-xl img1 object-cover mb-4"
+                src="assets/magic-support.png"
+                alt="magic-support"
+              />
+              <h3 class="text-xl font-semibold text-lime-300 py-4">
+                24*7 Support
+              </h3>
+            </div>
+            <!-- CARD 5 -->
+            <div class="rounded-2xl shadow-lg flex flex-col justify-start">
+              <img
+                class="rounded-xl img1 object-cover mb-4"
+                src="assets/magic-api.png"
+                alt="magic-api"
+              />
+              <h3 class="text-xl font-semibold text-lime-300 py-4">
+                Secure API
+              </h3>
+            </div>
+            <!-- CARD 6 -->
+            <div class="rounded-2xl shadow-lg flex flex-col justify-start">
+              <img
+                class="rounded-xl img1 object-cover mb-4"
+                src="assets/magic-analysis.png"
+                alt="magic-analysis"
+              />
+              <h3 class="text-xl font-semibold text-lime-300 py-4">
+                Analytics
+              </h3>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr
+      class="reveal-hr hidden md:block mx-auto md:max-w-[86%] rounded-2xl border border-lime-300 my-10"
+    />
+
+    <!-- What We Offer -->
+
+    <section class="md:py-12 rounded-2xl bg-black">
+      <div class="md:max-w-[86%] mx-auto px-4 py-10">
+        <!-- Section Heading -->
+        <h2
+          class="text-3xl md:text-4xl xl:text-5xl font-base leading-tight text-center py-4 reveal-heading overflow-hidden"
+        >
+          <span>What </span>
+          <span>We </span>
+          <span class="text-lime-300">Offer.</span>
+        </h2>
+
+        <p class="text-sm font-base opacity-65 text-center">
+          Innovation That Works for You
+        </p>
+
+        <!-- Carousel HTML -->
+        <div class="container mx-auto mt-10 lg:mt-16">
+          <div class="myCarousel1 owl-carousel owl-theme">
+            <!-- CARD 1 -->
+            <div class="rounded-2xl shadow-lg flex flex-col justify-start">
+              <img
+                class="w-full rounded-xl h-65 object-cover mb-4"
+                src="assets/electricity_bill.jpg"
+                alt="electricity_bill"
+              />
+              <h3 class="text-xl font-semibold text-lime-300">
+                Electricity Bills
+              </h3>
+              <p class="opacity-80 mt-2">
+                Pay all your power bills instantly using K Bill.
+              </p>
+            </div>
+
+            <!-- CARD 2 -->
+            <div class="rounded-2xl shadow-lg flex flex-col justify-start">
+              <img
+                class="rounded-xl h-65 w-full object-cover mb-4"
+                src="assets/water_bill.jpg"
+                alt="water_bill"
+              />
+              <h3 class="text-xl font-semibold text-lime-300">Water Bills</h3>
+              <p class="opacity-80 mt-2">
+                Quick, seamless payment for water supply bills.
+              </p>
+            </div>
+
+            <!-- CARD 3 -->
+            <div class="rounded-2xl shadow-lg flex flex-col justify-start">
+              <img
+                class="rounded-xl h-65 w-full object-cover mb-4"
+                src="assets/Gas_bill.jpg"
+                alt="gas_bill"
+              />
+              <h3 class="text-xl font-semibold text-lime-300">Gas Bills</h3>
+              <p class="opacity-80 mt-2">
+                Pay LPG and piped gas bills with one tap.
+              </p>
+            </div>
+
+            <!-- CARD 4 -->
+            <div class="rounded-2xl shadow-lg flex flex-col justify-start">
+              <img
+                class="rounded-xl h-65 w-full object-cover mb-4"
+                src="assets/DTH_bill.jpg"
+                alt="DTH_bill"
+              />
+              <h3 class="text-xl font-semibold text-lime-300">DTH Recharges</h3>
+              <p class="opacity-80 mt-2">
+                Recharge all major DTH service providers.
+              </p>
+            </div>
+            <!-- CARD 5 -->
+            <div class="rounded-2xl shadow-lg flex flex-col justify-start">
+              <img
+                class="rounded-xl h-65 w-full object-cover mb-4"
+                src="assets/Broadband_recharge.jpg"
+                alt="Broadband_recharge"
+              />
+              <h3 class="text-xl font-semibold text-lime-300">
+                Broadband Bills
+              </h3>
+              <p class="opacity-80 mt-2">
+                Pay broadband and Wi-Fi bills in seconds.
+              </p>
+            </div>
+
+            <!-- CARD 6 -->
+            <div class="rounded-2xl shadow-lg flex flex-col justify-start">
+              <img
+                class="rounded-xl h-65 w-full object-cover mb-4"
+                src="assets/Mobile_recharge.jpg"
+                alt="Mobile_recharge"
+              />
+              <h3 class="text-xl font-semibold text-lime-300">
+                Mobile Recharge
+              </h3>
+              <p class="opacity-80 mt-2">
+                Fast prepaid and postpaid mobile recharge.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <hr
+      class="reveal-hr hidden md:block mx-auto md:max-w-[86%] rounded-2xl border border-lime-300 my-10"
+    />
+
+    <!-- CIRcle component -->
+
+    <section
+      class="flex flex-col lg:flex-row items-center w-[100%] md:max-w-[86%] mx-auto px-4 my-20"
+    >
+      <div>
+        <h2
+          class="text-3xl lg:text-5xl xl:text-6xl font-base text-center lg:text-start py-4 reveal-heading overflow-hidden"
+        >
+          <span>Kepto Fintech</span><br />
+          <span>Scaling </span>
+          <span>Innovation </span>
+          <span>Across </span>
+          <span class="text-lime-300">India.</span>
+        </h2>
+      </div>
+      <div id="scroll-track" class="relative bg-black w-[100%] md:max-w-auto">
+        <!-- STICKY WRAPPER -->
+        <div
+          class="sticky top-0 h-screen w-full flex flex-col items-center justify-center overflow-hidden"
+        >
+          <!-- 
+                SCALE WRAPPER 
+                This div is controlled by JavaScript. It scales from 0.5 -> 1.0
+            -->
+          <div
+            id="scale-wrapper"
+            class="origin-center transition-transform duration-75 ease-out will-change-transform"
+            style="transform: scale(0.5); opacity: 0"
+          >
+            <!-- THE ORBIT COMPONENT (Your original code) -->
+            <div class="relative shrink-0 orbit-container-responsive">
+              <!-- RING 3 (Outer) -->
+              <div
+                class="absolute top-1/2 left-1/2 w-[100vmin] h-[100vmin] border-2 border-white rounded-full animate-orbit-cw duration-60s pointer-events-none"
+              >
+                <div
+                  class="absolute top-1/2 left-0 w-0 h-0 flex items-center justify-center"
+                >
+                  <div
+                    class="w-24 h-24 bg-white shadow-[0_10px_40px_-10px_rgba(0,0,0,0.1)] rounded-full flex items-center justify-center fix-rotation-cw duration-60s pointer-events-auto cursor-pointer hover:scale-110 transition-transform"
+                  >
+                    <div
+                      class="text-center leading-tight select-none rounded-full p-6"
+                    >
+                      <span class="block text-purple-600 font-bold text-sm"
+                        >Share Market</span
+                      >
+                    </div>
+                  </div>
+                </div>
+                <div class="absolute inset-0 rotate-45">
+                  <div
+                    class="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 w-4 h-4 bg-red-400 rounded-full shadow-md pointer-events-auto cursor-pointer hover:scale-150 transition-transform"
+                  ></div>
+                </div>
+              </div>
+
+              <!-- RING 2 (Middle) -->
+              <div
+                class="absolute top-1/2 left-1/2 w-[80vmin] h-[80vmin] border-2 border-white rounded-full animate-orbit-ccw duration-40s pointer-events-none"
+              >
+                <div class="absolute inset-0 rotate-[30deg]">
+                  <div
+                    class="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 w-0 h-0 flex items-center justify-center"
+                  >
+                    <div class="fix-rotation-ccw duration-40s">
+                      <div
+                        class="w-20 h-20 bg-white shadow-[0_10px_40px_-10px_rgba(0,0,0,0.1)] rounded-full flex items-center justify-center rotate-[-30deg] pointer-events-auto cursor-pointer hover:scale-110 transition-transform"
+                      >
+                        <span class="italic font-bold text-blue-700 text-lg"
+                          >pincode</span
+                        >
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="absolute inset-0 rotate-[140deg]">
+                  <div
+                    class="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 w-0 h-0 flex items-center justify-center"
+                  >
+                    <div class="fix-rotation-ccw duration-40s">
+                      <div
+                        class="w-20 h-20 bg-white shadow-[0_10px_40px_-10px_rgba(0,0,0,0.1)] rounded-full flex items-center justify-center rotate-[-140deg] pointer-events-auto cursor-pointer hover:scale-110 transition-transform"
+                      >
+                        <div class="flex flex-col items-center">
+                          <span class="text-orange-500 font-bold text-xs"
+                            >Indus</span
+                          >
+                          <span class="text-[8px] text-gray-500 uppercase"
+                            >Appstore</span
+                          >
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="absolute inset-0 rotate-[220deg]">
+                  <div
+                    class="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 w-6 h-6 bg-yellow-400 rounded-full shadow-md border-2 border-white pointer-events-auto cursor-pointer hover:scale-150 transition-transform"
+                  ></div>
+                </div>
+              </div>
+
+              <!-- RING 1 (Inner) -->
+              <div
+                class="absolute top-1/2 left-1/2 w-[60vmin] h-[60vmin] border-2 border-white rounded-full animate-orbit-cw duration-30s pointer-events-none"
+              >
+                <div class="absolute inset-0 rotate-[200deg]">
+                  <div
+                    class="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 w-8 h-8 bg-teal-300 rounded-full shadow-md border-4 border-white pointer-events-auto cursor-pointer hover:scale-150 transition-transform"
+                  ></div>
+                </div>
+              </div>
+
+              <!-- CENTER LOGO -->
+              <div
+                class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-30 w-32 h-32 rounded-full shadow-2xl flex items-center justify-center text-white text-5xl font-bold select-none p-4"
+              >
+                <img src="assets/KF-logo.png" alt="KF-logo" />
+              </div>
+            </div>
+
+            <!-- TEXT CONTENT -->
+            <div
+              class="absolute bottom-[1vh] left-1/2 -translate-x-1/2 z-40 pointer-events-none mt-12"
+            >
+              <!-- WHITE GLOW BEHIND -->
+              <div
+                class="absolute inset-0 -z-10 w-[110%] h-[130%] bg-black blur-xl rounded-full"
+              ></div>
+
+              <!-- ACTUAL CONTENT -->
+              <div class="text-center p-6 rounded-2xl w-max max-w-lg">
+                <p class="text-xl text-lime-300 tracking-widest uppercase mb-1">
+                  Advancement
+                </p>
+
+                <h2 class="text-3xl md:text-5xl font-bold text-white mb-1">
+                  Kepto Fintech
+                </h2>
+
+                <p class="text-lg md:text-xl text-neutral-400 font-medium">
+                  Driving Advancement Across India
+                </p>
+              </div>
+            </div>
+          </div>
+          <!-- End Scale Wrapper -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Marquee -->
+
+    <div class="w-full max-w-[1900px] mx-auto space-y-8 py-12">
+      <!-- ROW 1: RIGHT TO LEFT -->
+      <div class="marquee-container w-full overflow-hidden relative">
+        <!-- Inner wrapper for animation -->
+        <div
+          class="flex items-center gap-8 w-max animate-scroll-left"
+          id="row1"
+        >
+          <!-- Content injected by JS -->
+        </div>
+      </div>
+
+      <!-- ROW 2: LEFT TO RIGHT -->
+      <div class="marquee-container w-full overflow-hidden relative">
+        <div
+          class="flex items-center gap-8 w-max animate-scroll-right"
+          id="row2"
+        >
+          <!-- Content injected by JS -->
+        </div>
+      </div>
+
+      <!-- ROW 3: RIGHT TO LEFT -->
+      <div class="marquee-container w-full overflow-hidden relative">
+        <div
+          class="flex items-center gap-8 w-max animate-scroll-left"
+          id="row3"
+        >
+          <!-- Content injected by JS -->
+        </div>
+      </div>
+    </div>
+
+    <!-- INFO SECTION -->
+
+    <section class="relative w-full">
+      <div
+        id="first-section"
+        class="sticky top-[2rem] h-screen flex items-center justify-center overflow-hidden"
+      >
+        <div
+          class="relative w-full md:w-[86%] h-[80vh] lg:h-[65vh] bg-neutral-900 rounded-[3.5rem] shadow-[0_-20px_60px_-15px_rgba(0,0,0,0.3)] flex items-center overflow-hidden border-2 border-neutral-500 text-white"
+        >
+          <div class="w-full md:w-1/2 p-12 flex flex-col justify-center z-10">
+            <h2 class="text-3xl font-bold text-white mb-6 leading-tight">
+              Payment Modes
+            </h2>
+            <p
+              class="text-lg text-neutral-400 mb-8 text-neutral-400 leading-relaxed"
+            >
+              All payment methods, one smooth and secure checkout.
+            </p>
+
+            <button
+              class="group flex items-center gap-3 text-lg font-semibold transition-all text-white underline"
+            >
+              <a href="/services.html">Know More</a>
+              <span
+                class="group-hover:translate-x-2 transition-transform duration-300"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="2"
+                  stroke="currentColor"
+                  class="w-6 h-6"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M17.25 8.25L21 12m0 0l-3.75 3.75M21 12H3"
+                  />
+                </svg>
+              </span>
+            </button>
+          </div>
+
+          <div
+            class="bg-neutral-900 hidden md:block w-1/2 absolute right-[2%] rounded-full"
+          >
+            <img
+              src="assets/payment_mode1.jpg"
+              alt="Device"
+              class="w-[100%] rounded-[40px]"
+            />
+          </div>
+        </div>
+      </div>
+
+      <div
+        id="second-section"
+        class="sticky top-[4rem] h-screen flex items-center justify-center overflow-hidden"
+      >
+        <div
+          class="relative md:w-[84%] h-[80vh] lg:h-[65vh] bg-neutral-900 rounded-[3.5rem] shadow-[0_-20px_60px_-15px_rgba(0,0,0,0.3)] flex items-center overflow-hidden border-2 border-neutral-500 text-white"
+        >
+          <div class="w-full md:w-1/2 p-12 flex flex-col justify-center z-10">
+            <h2 class="text-3xl font-bold mb-6 leading-tight">Zero Charges</h2>
+            <p class="text-lg mb-8 text-neutral-400 leading-relaxed">
+              Accept payments without losing a single rupee — no hidden fees, no
+              MDR, no gateway deductions on any mode.
+            </p>
+            <button
+              class="group flex items-center gap-3 text-lg font-semibold transition-all underline"
+            >
+              <a href="/services.html">Know More</a>
+              <span
+                class="group-hover:translate-x-2 transition-transform duration-300"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="2"
+                  stroke="currentColor"
+                  class="w-6 h-6"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M17.25 8.25L21 12m0 0l-3.75 3.75M21 12H3"
+                  />
+                </svg>
+              </span>
+            </button>
+          </div>
+
+          <div
+            class="bg-neutral-900 hidden md:block w-1/2 absolute right-[2%] rounded-full"
+          >
+            <img
+              src="assets/charges.jpg"
+              alt="Device"
+              class="w-[100%] rounded-[40px]"
+            />
+          </div>
+        </div>
+      </div>
+
+      <div
+        id="third-section"
+        class="sticky top-[6rem] h-screen flex items-center justify-center overflow-hidden"
+      >
+        <div
+          class="relative md:w-[82%] h-[80vh] lg:h-[65vh] bg-neutral-900 rounded-[3.5rem] shadow-[0_-20px_60px_-15px_rgba(0,0,0,0.3)] flex items-center overflow-hidden border-2 border-neutral-500"
+        >
+          <div class="w-full md:w-1/2 p-12 flex flex-col justify-center z-10">
+            <h2 class="text-3xl font-bold text-white mb-6 leading-tight">
+              Multi-Layer Payment Security
+            </h2>
+            <p class="text-lg mb-8 text-neutral-400 leading-relaxed">
+              Your payments stay safe and protected at all times, no matter how
+              you choose to pay.
+            </p>
+            <button
+              class="group flex items-center gap-3 text-lg font-semibold transition-all underline"
+            >
+              <a href="/services.html">Know More</a>
+              <span
+                class="group-hover:translate-x-2 transition-transform duration-300"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="2"
+                  stroke="currentColor"
+                  class="w-6 h-6"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M17.25 8.25L21 12m0 0l-3.75 3.75M21 12H3"
+                  />
+                </svg>
+              </span>
+            </button>
+          </div>
+
+          <div
+            class="bg-neutral-900 hidden md:block w-1/2 absolute right-[2%] rounded-full"
+          >
+            <img
+              src="assets/secure.jpg"
+              alt="Device"
+              class="w-[100%] rounded-[40px]"
+            />
+          </div>
+        </div>
+      </div>
+
+      <div
+        id="last-section"
+        class="sticky top-[8rem] h-screen flex items-center justify-center overflow-hidden"
+      >
+        <div
+          class="relative md:w-[80%] h-[80vh] lg:h-[65vh] bg-neutral-900 rounded-[3.5rem] shadow-[0_-20px_60px_-15px_rgba(0,0,0,0.3)] flex items-center overflow-hidden border-2 border-neutral-500"
+        >
+          <div class="w-full md:w-1/2 p-12 flex flex-col justify-center z-10">
+            <h2
+              class="text-3xl font-bold text-white my-2 lg:mb-6 leading-tight"
+            >
+              Smart Analytics & Insights
+            </h2>
+            <p class="text-lg text-neutral-400 my-2 lg:mb-8 leading-relaxed">
+              See every payment and settlement clearly with real-time dashboards
+              and smart insights.
+            </p>
+            <button
+              class="group flex items-center gap-1 text-lg font-semibold transition-all underline"
+            >
+              <a href="/services.html">Know More</a>
+              <span
+                class="group-hover:translate-x-2 transition-transform duration-300"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="2"
+                  stroke="currentColor"
+                  class="w-6 h-6"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M17.25 8.25L21 12m0 0l-3.75 3.75M21 12H3"
+                  />
+                </svg>
+              </span>
+            </button>
+          </div>
+
+          <div
+            class="bg-neutral-900 hidden md:block w-1/2 absolute right-[2%] rounded-full"
+          >
+            <img
+              src="assets/insight.jpg"
+              alt="Device"
+              class="w-[100%] rounded-[40px]"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr
+      class="hidden md:block mx-auto md:max-w-[86%] rounded-2xl border border-lime-300 my-4"
+    />
+
+    <!-- footer -->
+    <section class="md:pt-12 rounded-2xl bg-black">
+      <div class="md:max-w-[86%] mx-auto px-4 py-10">
+        <!-- Outer Black Wrapper (already chosen by you) -->
+
+        <!-- Glassmorphism Inner Footer -->
+        <div
+          class="backdrop-blur-xl bg-white/10 border border-white/10 rounded-3xl p-10 md:flex justify-between"
+        >
+          <!-- LEFT SIDE — Links -->
+          <div class="space-y-6">
+            <div>
+              <h3 class="text-white text-xl font-semibold mb-3">Company</h3>
+              <ul class="space-y-2 text-gray-300">
+                <li>
+                  <a
+                    href="./about-us.html"
+                    class="hover:text-lime-300 transition"
+                    aria-label="Read more about Kepto Fintech company"
+                    >About Us</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="./terms-conditions.html"
+                    class="hover:text-lime-300 transition"
+                    aria-label="Read more about Kepto Fintech company Terms and Conditions"
+                    >Terms & Conditions</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="./privacy-policy.html"
+                    class="hover:text-lime-300 transition"
+                    aria-label="Read more about Kepto Fintech company Privacy Policies"
+                    >Privacy Policy</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="./contact-us.html"
+                    class="hover:text-lime-300 transition"
+                    aria-label="Reach us via"
+                    >Contact Us</a
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="mt-10 md:mt-0">
+            <h3 class="text-white text-xl font-semibold mb-3">Services</h3>
+            <ul class="space-y-2 text-gray-300">
+              <li>
+                <a
+                  href="./services.html"
+                  class="hover:text-lime-300 transition"
+                  aria-label="Check out Vendor payment Service"
+                  >Vendor Payment</a
+                >
+              </li>
+              <li>
+                <a
+                  href="./services.html"
+                  class="hover:text-lime-300 transition"
+                  aria-label="Check out Rent payment Service"
+                  >Rent Payment</a
+                >
+              </li>
+              <li>
+                <a
+                  href="./services.html"
+                  class="hover:text-lime-300 transition"
+                  aria-label="Check out mobile payment Service"
+                  >Mobile Recharge</a
+                >
+              </li>
+              <li>
+                <a
+                  href="./services.html"
+                  class="hover:text-lime-300 transition"
+                  aria-label="Check out electricity payment Service"
+                  >Electricity Bill</a
+                >
+              </li>
+              <li>
+                <a
+                  href="./services.html"
+                  class="hover:text-lime-300 transition"
+                  aria-label="Check out DTH payment Service"
+                  >DTH</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- RIGHT SIDE — Address -->
+          <div class="mt-10 md:mt-0 max-w-sm">
+            <h3 class="text-white text-xl font-semibold mb-3">Address</h3>
+            <p class="text-neutral-300">
+              306, Coral Group , Sahakar marg , Lal kothi ,<br />
+              Jaipur - 302017, Rajasthan
+
+              <a
+                href="https://goo.gl/maps/YOUR_MAP_ID_HERE"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="hover:text-lime-300 transition"
+              >
+              </a>
+            </p>
+
+            <!-- Social Icons -->
+            <div class="flex space-x-4 mt-6">
+              <a
+                href="https://www.linkedin.com/company/kepto-fintech"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkdIn"
+                class="flex items-center justify-center h-10 w-10 bg-white/10 hover:bg-lime-300 hover:text-black backdrop-blur transition"
+              >
+                <i class="ri-linkedin-fill text-xl"></i>
+              </a>
+              <a
+                href="https://www.x.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Twitter"
+                class="flex items-center justify-center h-10 w-10 bg-white/10 hover:bg-lime-300 hover:text-black backdrop-blur transition"
+              >
+                <i class="ri-twitter-x-fill text-xl"></i>
+              </a>
+              <a
+                href="https://www.facebook.com/profile.php?id=61584850254249&mibextid=wwXIfr&rdid=r9wFGU9UbibtsnWn&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F18Cxqm7Ueu%2F%3Fmibextid%3DwwXIfr#"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Facebook"
+                class="flex items-center justify-center h-10 w-10 bg-white/10 hover:bg-lime-300 hover:text-black backdrop-blur transition"
+              >
+                <i class="ri-facebook-fill text-xl"></i>
+              </a>
+
+              <a
+                href="https://www.instagram.com/keptofintech/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Instagram"
+                class="flex items-center justify-center h-10 w-10 bg-white/10 hover:bg-lime-300 hover:text-black backdrop-blur transition"
+              >
+                <i class="ri-instagram-fill text-xl"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- COPYRIGHT -->
+        <div id="year" class="text-gray-400 mt-6 text-sm">
+          ™ <span id="currentYear"></span> KEPTO FINTECH PVT. LTD — ALL RIGHTS
+          RESERVED.
+        </div>
+      </div>
+    </section>
+
+    <script src="script.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+  </body>
+</html>

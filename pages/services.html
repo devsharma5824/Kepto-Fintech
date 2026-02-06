@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Kepto is a secure digital payments platform to pay electricity, water, gas, broadband, DTH, and mobile bills instantly with a fast, seamless user experience."
+    />
+    <title>Services - Kepto Fintech</title>
+   <link
+      rel="shortcut icon"
+      href="../assets/fav_icon.png"
+      type="image/x-icon"
+    />
+    <link href="../style.css" rel="stylesheet" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css"
+      xintegrity="sha512-XcIsjKMcuVe0Ucj/xgIXQnytNwBttJbNjltBV18IOnru2lDPe9KRRyvCXw6Y5H415vbBLRm8+q6fmLUU7DfO6Q=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="transition-opacity duration-700 bg-black text-white">
+    <!-- Navbar -->
+    <section
+      id="nav"
+      class="py-4 border-b-[.5px] border-b-neutral-800 bg-black/50 backdrop-blur-md sticky top-0 z-50"
+    >
+      <nav class="md:max-w-[86%] mx-auto px-4 lg:px-0 bg-transparent">
+        <div class="flex justify-between items-center">
+          <!-- LEFT : LOGO + DESKTOP MENU -->
+
+          <div class="flex items-center space-x-4 font-base">
+            <a class="flex items-center group" href="../index.html">
+              <img
+                class="w-10 lg:w-12 mr-1 transition-transform group-hover:scale-105"
+                src="../assets/KF-logo.jpg"
+                alt="Kepto Brand Logo"
+                onerror="this.style.display='none'"
+              />
+              <span
+                class="relative pr-6 text-xl mb-3 lg:text-2xl font-bold leading-tight"
+              >
+                KEPTO<br /><span
+                  class="absolute top-[75%] text-sm tracking-widest text-neutral-400 group-hover:text-lime-300 transition-colors"
+                  >FINTECH</span
+                >
+              </span>
+            </a>
+
+            <!-- DESKTOP MENU -->
+            <ul class="hidden lg:flex items-center space-x-8 ml-8">
+              <li>
+                <a
+                  class="hover:text-lime-300 duration-300 text-sm font-medium tracking-wide"
+                  href="../index.html"
+                  >Home
+                </a>
+              </li>
+              <li>
+                <a
+                  class="hover:text-lime-300 duration-300 text-sm font-medium tracking-wide"
+                  href="./aboutUs.html"
+                  >About Us
+                </a>
+              </li>
+              <li>
+                <a
+                  class="hover:text-lime-300 duration-300 text-sm font-medium tracking-wide"
+                  href="./services.html"
+                  >Services
+                </a>
+              </li>
+              <li>
+                <a
+                  class="hover:text-lime-300 duration-300 text-sm font-medium tracking-wide"
+                  href="./terms&Conditions.html"
+                  >Terms & Conditions
+                </a>
+              </li>
+
+              <!-- DROPDOWN MENU ITEM -->
+              <li class="relative group">
+                <a
+                  class="hover:text-lime-300 duration-300 cursor-pointer flex items-center gap-1 text-sm font-medium tracking-wide"
+                >
+                  Policies
+                  <i
+                    class="ri-arrow-down-s-fill transition-transform duration-300 group-hover:rotate-180"
+                  ></i>
+                </a>
+
+                <!-- DROPDOWN CONTENT -->
+                <!-- 'pt-4' creates an invisible bridge so mouse doesn't disconnect -->
+                <div
+                  class="absolute left-0 top-full pt-4 w-56 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 transform translate-y-2 group-hover:translate-y-0"
+                >
+                  <div
+                    class="bg-neutral-900/95 backdrop-blur-xl border border-neutral-800 rounded-xl shadow-2xl overflow-hidden flex flex-col p-1"
+                  >
+                    <a
+                      href="./privacyPolicy.html"
+                      class="px-4 py-3 text-sm text-neutral-300 hover:text-lime-300 hover:bg-white/5 rounded-lg transition-colors flex items-center justify-between group/item"
+                    >
+                      Privacy Policy
+                      <i
+                        class="ri-arrow-right-s-line opacity-0 -translate-x-2 group-hover/item:opacity-100 group-hover/item:translate-x-0 transition-all text-lime-300"
+                      ></i>
+                    </a>
+
+                    <a
+                      href="./refund&CancellationPolicy.html"
+                      class="px-4 py-3 text-sm text-neutral-300 hover:text-lime-300 hover:bg-white/5 rounded-lg transition-colors flex items-center justify-between group/item"
+                    >
+                      Refund & Cancellation Policy
+                      <i
+                        class="ri-arrow-right-s-line opacity-0 -translate-x-2 group-hover/item:opacity-100 group-hover/item:translate-x-0 transition-all text-lime-300"
+                      ></i>
+                    </a>
+                    <a
+                      href="./paymentPolicy.html"
+                      class="px-4 py-3 text-sm text-neutral-300 hover:text-lime-300 hover:bg-white/5 rounded-lg transition-colors flex items-center justify-between group/item"
+                    >
+                      Payment Policy
+                      <i
+                        class="ri-arrow-right-s-line opacity-0 -translate-x-2 group-hover/item:opacity-100 group-hover/item:translate-x-0 transition-all text-lime-300"
+                      ></i>
+                    </a>
+                    <a
+                      href="./AML&CFTPolicy.html"
+                      class="px-4 py-3 text-sm text-neutral-300 hover:text-lime-300 hover:bg-white/5 rounded-lg transition-colors flex items-center justify-between group/item"
+                    >
+                      AML & CFT Policy
+                      <i
+                        class="ri-arrow-right-s-line opacity-0 -translate-x-2 group-hover/item:opacity-100 group-hover/item:translate-x-0 transition-all text-lime-300"
+                      ></i>
+                    </a>
+                    <a
+                      href="./dataSecurity&CompliancePolicy.html"
+                      class="px-4 py-3 text-sm text-neutral-300 hover:text-lime-300 hover:bg-white/5 rounded-lg transition-colors flex items-center justify-between group/item"
+                    >
+                      Data Security & Compliance Policy
+                      <i
+                        class="ri-arrow-right-s-line opacity-0 -translate-x-2 group-hover/item:opacity-100 group-hover/item:translate-x-0 transition-all text-lime-300"
+                      ></i>
+                    </a>
+                    <a
+                      href="./kycPolicy.html"
+                      class="px-4 py-3 text-sm text-neutral-300 hover:text-lime-300 hover:bg-white/5 rounded-lg transition-colors flex items-center justify-between group/item"
+                    >
+                      KYC (Know Your Customer) Policy
+
+                      <i
+                        class="ri-arrow-right-s-line opacity-0 -translate-x-2 group-hover/item:opacity-100 group-hover/item:translate-x-0 transition-all text-lime-300"
+                      ></i>
+                    </a>
+                    <a
+                      href="./grievanceRedressalPolicy.html"
+                      class="px-4 py-3 text-sm text-neutral-300 hover:text-lime-300 hover:bg-white/5 rounded-lg transition-colors flex items-center justify-between group/item"
+                    >
+                      Grievance Redressal Policy
+
+                      <i
+                        class="ri-arrow-right-s-line opacity-0 -translate-x-2 group-hover/item:opacity-100 group-hover/item:translate-x-0 transition-all text-lime-300"
+                      ></i>
+                    </a>
+                  </div>
+                </div>
+              </li>
+
+              <li>
+                <a
+                  class="bg-white text-black px-5 py-2 rounded-full font-semibold hover:bg-lime-300 hover:scale-105 transition-all duration-300 text-sm"
+                  href="./contactUs.html"
+                  >Contact Us
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- RIGHT : BUTTON + MOBILE MENU ICON -->
+          <div class="flex items-center">
+            <!-- MOBILE MENU ICON -->
+            <button id="menuBtn" class="text-3xl lg:hidden ml-4 text-white">
+              <i class="ri-menu-fold-fill"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- MOBILE DROPDOWN MENU -->
+        <div
+          id="mobileMenu"
+          class="hidden flex-col space-y-4 lg:hidden py-6 pl-4 border-t border-neutral-800 mt-4 bg-neutral-900/50 rounded-b-xl"
+        >
+          <a href="../index.html" class="block hover:text-lime-300">Home</a>
+          <a href="./aboutUs.html" class="block hover:text-lime-300"
+            >About Us</a
+          >
+          <a href="./services.html" class="block hover:text-lime-300"
+            >Services</a
+          >
+          <a href="./terms&Conditions.html" class="block hover:text-lime-300"
+            >Terms & Conditions</a
+          >
+
+          <!-- Mobile Submenu -->
+          <div class="space-y-2">
+            <div class="text-neutral-400 text-sm uppercase tracking-wider mb-2">
+              Policies
+            </div>
+            <a
+              href="./privacyPolicy.html"
+              class="block pl-4 text-sm text-neutral-300 hover:text-lime-300 border-l border-neutral-700"
+              >Privacy Policy</a
+            >
+            <a
+              href="./refund&CancellationPolicy.html"
+              class="block pl-4 text-sm text-neutral-300 hover:text-lime-300 border-l border-neutral-700"
+              >Refund & Cancellation Policy</a
+            >
+            <a
+              href="./paymentPolicy.html"
+              class="block pl-4 text-sm text-neutral-300 hover:text-lime-300 border-l border-neutral-700"
+              >Payment Policy</a
+            >
+            <a
+              href="./AMF&CFTPolicy.html"
+              class="block pl-4 text-sm text-neutral-300 hover:text-lime-300 border-l border-neutral-700"
+              >AML & CFT Policy</a
+            >
+            <a
+              href="./dataSecurity&CompliancePolicy.html"
+              class="block pl-4 text-sm text-neutral-300 hover:text-lime-300 border-l border-neutral-700"
+              >Date Security & Compliance Policy</a
+            >
+            <a
+              href="./AMF&CFTPolicy.html"
+              class="block pl-4 text-sm text-neutral-300 hover:text-lime-300 border-l border-neutral-700"
+              >AML & CFT Policy</a
+            >
+            <a
+              href="./kycPolicy.html"
+              class="block pl-4 text-sm text-neutral-300 hover:text-lime-300 border-l border-neutral-700"
+              >KYC (Know Your Customer) Policy</a
+            >
+            <a
+              href="./grievanceRedressalPolicy.html"
+              class="block pl-4 text-sm text-neutral-300 hover:text-lime-300 border-l border-neutral-700"
+              >Grievance Redressal Policy</a
+            >
+          </div>
+
+          <a href="./contactUs.html" class="block hover:text-lime-300"
+            >Contact Us</a
+          >
+        </div>
+      </nav>
+    </section>
+    <!-- Main -->
+    <section class="md:py-12 pb-10 rounded-2xl bg-black">
+      <div class="md:max-w-[86%] mx-auto px-4 py-6">
+        <main
+          class="flex items-center justify-center px-2 md:px-4 pt-20 overflow-hidden"
+        >
+          <div
+            class="relative w-full bg-neutral-900/60 backdrop-blur-2xl border border-white/10 rounded-[2.5rem] shadow-2xl p-4 sm:p-8 md:p-16 text-center z-10 overflow-hidden"
+          >
+            <!-- Decorative top highlight -->
+            <div
+              class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-lime-500/50 to-transparent"
+            ></div>
+
+            <!-- Content -->
+            <h1
+              class="text-3xl md:text-4xl xl:text-5xl font-base leading-tight text-center py-4 overflow-hidden"
+            >
+              <span>Our </span>
+              <span class="text-lime-300">Services </span>
+            </h1>
+
+            <div
+              class="w-24 h-1 bg-neutral-800 mx-auto rounded-full mb-10"
+            ></div>
+
+            <!-- Placeholder for your content -->
+            <div
+              class="text-left space-y-6 text-neutral-300 leading-relaxed font-light"
+            >
+              <p class="text-white">
+                At
+                <span class="text-lime-300 font-semibold"
+                  >Kepto Fintech Pvt. Ltd.</span
+                >, we deliver advanced, secure, and scalable technology
+                solutions designed to meet the evolving needs of the digital
+                financial ecosystem. Our services are built on strong regulatory
+                compliance, superior engineering standards, and a commitment to
+                operational excellence. We partner with enterprises, banks,
+                NBFCs, and technology-driven organizations to create robust and
+                future-ready financial platforms.
+              </p>
+
+              <h1
+                class="text-2xl md:text-3xl xl:text-4xl font-base leading-tight text-start py-4 overflow-hidden"
+              >
+                <span class="text-lime-300"
+                  >1. BBPS Bill Payment Solutions
+                </span>
+              </h1>
+
+              <p class="text-white">
+                As an authorized and verified BBPS Agent Institution, Kepto
+                Fintech offers a comprehensive bill payment infrastructure
+                aligned with NPCI guidelines. Our BBPS solutions enable
+                businesses to provide seamless, real-time, and error-free bill
+                payment services across multiple categories, including:
+              </p>
+
+              <p class="text-white">
+                - Electricity
+                <br />
+                - DTH <br />
+                - Water <br />
+                - Gas <br />
+                - Telecom <br />
+                - Loan Repayments <br />
+                - FASTag <br />
+                - Subscription Services <br />
+                <br />
+                <span class="text-lime-300 font-semibold"
+                  >> Key Capabilities:</span
+                >
+                <br />
+                - High-availability architecture
+                <br />
+                - Secure and compliant transaction processing
+                <br />
+                - Instant confirmation and reconciliation
+                <br />
+                - Merchant dashboards & reporting tools
+                <br />
+                - Scalable integration for startups to enterprises
+              </p>
+
+              <p class="text-white">
+                Our BBPS system is built to deliver reliability, transparency,
+                and superior user experience.
+              </p>
+
+              <h1
+                class="text-2xl md:text-3xl xl:text-4xl font-base leading-tight text-start py-4 overflow-hidden"
+              >
+                <span class="text-lime-300"
+                  >2. Custom Payment Architecture for Enterprises & Institutions
+                </span>
+              </h1>
+
+              <p class="text-white">
+                We specialize in designing and implementing end-to-end custom
+                payment ecosystems tailored to the needs of large organizations,
+                e-commerce platforms, fintech startups, and service providers.
+                <br />
+                Our solutions enable smooth and secure digital payment
+                experiences across all major modes.
+              </p>
+
+              <h1
+                class="text-2xl md:text-3xl xl:text-4xl font-base leading-tight text-start py-4 overflow-hidden"
+              >
+                <span>What We </span>
+                <span class="text-lime-300">Offer </span>
+              </h1>
+
+              <p class="text-white">
+                - Multi-mode payment integration (UPI, Cards, Net Banking,
+                Wallets)
+                <br />
+                - Automated reconciliation & settlement workflows
+                <br />
+                - Fraud prevention & risk monitoring systems
+                <br />
+                - High-traffic transaction handling
+                <br />
+                - API-driven modular architecture
+                <br />
+                - Custom merchant dashboards and analytics
+                <br />
+                <br />
+                We empower businesses to operate with full financial automation,
+                minimal downtime, and complete control over their payment flow.
+              </p>
+
+              <h1
+                class="text-2xl md:text-3xl xl:text-4xl font-base leading-tight text-start py-4 overflow-hidden"
+              >
+                <span class="text-lime-300"
+                  >3. CRM Solutions for Banks, NBFCs & Financial Institutions
+                </span>
+              </h1>
+
+              <p class="text-white">
+                Kepto Fintech provides specialized Customer Relationship
+                Management systems crafted for the operational needs of banks
+                and NBFCs. Our CRM platforms support the full lifecycle of
+                customer acquisition, verification, onboarding, and service
+                management.
+                <br /><br />
+                <span class="text-lime-300 font-semibold">
+                  Features & Functionalities:
+                </span>
+              </p>
+
+              <p class="text-white">
+                - Lead acquisition and distribution
+                <br />
+                - Loan origination systems (LOS)
+                <br />
+                - KYC verification modules
+                <br />
+                - Automated notifications & reminders
+                <br />
+                - E-documentation & approval workflows
+                <br />
+                - Agent & performance tracking
+                <br />
+                - Real-time dashboards & compliance monitoring
+                <br />
+                <br />
+                Our CRM solutions enhance productivity, reduce manual effort,
+                and help financial institutions scale with confidence.
+              </p>
+
+              <h1
+                class="text-2xl md:text-3xl xl:text-4xl font-base leading-tight text-start py-4 overflow-hidden"
+              >
+                <span class="text-lime-300"
+                  >4. Invoicing & Billing Solutions
+                </span>
+              </h1>
+
+              <p class="text-white">
+                Our advanced invoicing solutions enable businesses to simplify
+                and digitize their entire billing process. <br />
+                <br />
+                Designed for SMEs, enterprises, and service-based organizations,
+                our invoicing system includes:
+              </p>
+
+              <p class="text-white">
+                - GST-compliant invoices <br />
+                - Recurring billing options <br />
+                - Automated payment links <br />
+                - Real-time payment tracking
+                <br />
+                - Expense and revenue management
+                <br />
+                - Detailed financial reports & analytics
+                <br />
+                - Multi-user and role-based access
+                <br /><br />
+                Our platform helps organizations reduce errors, improve cash
+                flow, and maintain complete financial visibility.
+              </p>
+
+              <h1
+                class="text-2xl md:text-3xl xl:text-4xl font-base leading-tight text-start py-4 overflow-hidden"
+              >
+                <span class="text-lime-300"
+                  >5. Technology Consultation & Integration Services
+                </span>
+              </h1>
+
+              <p class="text-white">
+                Kepto Fintech offers consultation and integration services for
+                companies transitioning into digital finance or expanding
+                existing infrastructures.
+              </p>
+
+              <p class="text-white">
+                <span class="text-lime-300 font-semibold"
+                  >Services Include:
+                </span>
+                <br />
+                - Payment system design consultation
+                <br />
+                - API integration & optimization
+                <br />
+                - Compliance and security alignment
+                <br />
+                - System migration & scalability planning
+                <br />
+                - Architecture modernization
+                <br /><br />
+                We ensure seamless adoption of fintech solutions without
+                disrupting existing operations.
+              </p>
+
+              <h1
+                class="text-2xl md:text-3xl xl:text-4xl font-base leading-tight text-start py-4 overflow-hidden"
+              >
+                <span>Why Our Services</span>
+                <span class="text-lime-300"> Stand Out </span>
+              </h1>
+
+              <p class="text-white">
+                - Enterprise-grade security & data protection
+                <br />
+                - Proven experience with financial technologies
+                <br />
+                - Strong compliance with RBI, NPCI, and industry frameworks
+                <br />
+                - Modular, scalable, and customizable architecture
+                <br />
+                - Dedicated support & ongoing maintenance
+                <br />
+                - Robust performance even under high transaction volumes
+              </p>
+
+              <br />
+              <a href="mailto:support@keptofintech.com" class="text-white">
+                <span class="text-lime-300 font-semibold"
+                  >Customer Support : </span
+                >support@keptofintech.com
+              </a>
+              <br />
+              <a href="https://www.keptofintech.com" class="text-white">
+                <span class="text-lime-300 font-semibold">Website : </span
+                >www.keptofintech.com
+              </a>
+            </div>
+          </div>
+        </main>
+      </div>
+      <div id="year" class="text-center text-gray-400 mt-6 text-sm">
+        © <span id="currentYear"></span> KEPTO FINTECH PVT. LTD — ALL RIGHTS
+        RESERVED.
+      </div>
+    </section>
+<script>
+      document.getElementById("currentYear").textContent =
+        new Date().getFullYear();
+    </script>
+  </body>
+</html>
