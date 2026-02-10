@@ -7,8 +7,8 @@ gsap.to("#progressBar", {
     trigger: "body", // Track the whole body
     start: "top top", // Start when top of body hits top of viewport
     end: "bottom bottom", // End when bottom of body hits bottom of viewport
-    scrub: 0.3 // Smoothness (0 = instant, 1 = heavy lag)
-  }
+    scrub: 0.3, // Smoothness (0 = instant, 1 = heavy lag)
+  },
 });
 
 // TS particle
@@ -67,7 +67,7 @@ document.addEventListener("DOMContentLoaded", () => {
         }
       });
     },
-    { threshold: 0.4 } // when 40% of element is visible
+    { threshold: 0.4 }, // when 40% of element is visible
   );
 
   hrs.forEach((hr) => observer1.observe(hr));
@@ -124,7 +124,7 @@ tl.from(".magic-heading", {
     opacity: 0,
     duration: 1,
   },
-  "<"
+  "<",
 );
 
 $(".myCarousel2").owlCarousel({
@@ -369,7 +369,7 @@ window.addEventListener("scroll", () => {
 
 // Select all right images
 const rightImages = document.querySelectorAll(
-  "#first-section img, #second-section img, #third-section img, #last-section img"
+  "#first-section img, #second-section img, #third-section img, #last-section img",
 );
 
 // Initialize images offscreen to the right
@@ -392,7 +392,7 @@ const observer = new IntersectionObserver(
   },
   {
     threshold: 0.3, // 30% of element visible triggers animation
-  }
+  },
 );
 
 // Observe each image
