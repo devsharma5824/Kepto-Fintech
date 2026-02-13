@@ -13,6 +13,8 @@
       href="../assets/fav_icon.png"
       type="image/x-icon"
     />
+    <link rel="canonical" href="https://keptofintech.com/pages/paymentPolicy.html" />
+
     <link href="../style.css" rel="stylesheet" />
     <link
       rel="stylesheet"
@@ -263,7 +265,7 @@
     <section class="md:py-12 pb-10 rounded-2xl bg-black">
       <div class="md:max-w-[86%] mx-auto px-2 md:px-4 py-6">
         <main
-          class="flex items-center justify-center px-4 pt-20 overflow-hidden"
+          class="flex items-center justify-center px-4 pt-6 overflow-hidden"
         >
           <div
             class="relative w-full bg-neutral-900/60 backdrop-blur-2xl border border-white/10 rounded-[2.5rem] shadow-2xl p-4 sm:p-8 md:p-16 text-center z-10 overflow-hidden"
@@ -710,6 +712,18 @@
     <script>
       document.getElementById("currentYear").textContent =
         new Date().getFullYear();
+
+        const btn1 = document.getElementById("menuBtn");
+      const menu = document.getElementById("mobileMenu");
+
+      btn1.addEventListener("click", () => {
+        menu.classList.toggle("hidden");
+
+        // toggle icon (menu <-> close)
+        btn1.innerHTML = menu.classList.contains("hidden")
+          ? '<i class="ri-menu-fold-fill"></i>'
+          : '<i class="ri-menu-fold-2-fill"></i>';
+      });
     </script>
   </body>
 </html>

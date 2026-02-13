@@ -18,6 +18,7 @@
       crossorigin="anonymous"
       referrerpolicy="no-referrer"
     />
+    <link rel="canonical" href="https://keptofintech.com/pages/broadbandBillPayment.html" />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -25,11 +26,14 @@
       href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../style.css" />
     <script src="https://cdn.tailwindcss.com"></script>
   </head>
 
   <body class="bg-black text-white font-[Poppins]">
+
+    <!-- NAV -->
+
     <section
       id="nav"
       class="py-4 border-b-[.5px] border-b-neutral-800 bg-black/50 backdrop-blur-md sticky top-0 z-50"
@@ -260,7 +264,9 @@
         </div>
       </nav>
     </section>
+
     <!-- MAIN SECTION -->
+    
     <section class="py-20">
       <div class="max-w-[86%] mx-auto px-4">
         <div
@@ -292,9 +298,7 @@
               Support for all major Broadband Service Providers.
             </div>
             <div class="feature-card">Instant view of outstanding amount.</div>
-            <div class="feature-card">
-              Real-time payment confirmation.
-            </div>
+            <div class="feature-card">Real-time payment confirmation.</div>
             <div class="feature-card">24×7 availability.</div>
             <div class="feature-card">Secure & encrypted transactions.</div>
             <div class="feature-card">Digital receipt & payment history.</div>
@@ -500,9 +504,21 @@
       </section>
     </section>
 
-     <script>
+    <script>
       document.getElementById("currentYear").textContent =
         new Date().getFullYear();
+
+      const btn1 = document.getElementById("menuBtn");
+      const menu = document.getElementById("mobileMenu");
+
+      btn1.addEventListener("click", () => {
+        menu.classList.toggle("hidden");
+
+        // toggle icon (menu <-> close)
+        btn1.innerHTML = menu.classList.contains("hidden")
+          ? '<i class="ri-menu-fold-fill"></i>'
+          : '<i class="ri-menu-fold-2-fill"></i>';
+      });
     </script>
   </body>
 </html>

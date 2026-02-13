@@ -62,8 +62,8 @@ document.addEventListener("DOMContentLoaded", () => {
           entry.target.classList.add("active");
         }
         if (entry.isIntersecting) {
-          hr.style.transform = "scaleX(1)";
-          hr.style.opacity = "1";
+          entry.target.style.transform = "scaleX(1)";
+          entry.target.style.opacity = "1";
         }
       });
     },

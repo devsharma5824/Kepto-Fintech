@@ -13,11 +13,13 @@
       href="../assets/fav_icon.png"
       type="image/x-icon"
     />
+    <link rel="canonical" href="https://keptofintech.com/pages/aboutUs.html" />
+
     <link href="../style.css" rel="stylesheet" />
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css"
-      xintegrity="sha512-XcIsjKMcuVe0Ucj/xgIXQnytNwBttJbNjltBV18IOnru2lDPe9KRRyvCXw6Y5H415vbBLRm8+q6fmLUU7DfO6Q=="
+      integrity="sha512-XcIsjKMcuVe0Ucj/xgIXQnytNwBttJbNjltBV18IOnru2lDPe9KRRyvCXw6Y5H415vbBLRm8+q6fmLUU7DfO6Q=="
       crossorigin="anonymous"
       referrerpolicy="no-referrer"
     />
@@ -28,27 +30,46 @@
       rel="stylesheet"
     />
     <script src="https://cdn.tailwindcss.com"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              lime: {
+                300: "#bef264",
+              },
+            },
+          },
+        },
+      };
+    </script>
   </head>
-  <body class="transition-opacity duration-700 bg-black text-white">
-    <!-- Navbar -->
+
+  <body
+    class="transition-opacity duration-700 bg-black text-white font-['Poppins'] overflow-x-hidden"
+  >
+    <!-- Navigation Bar -->
+
     <section
       id="nav"
-      class="py-4 border-b-[.5px] border-b-neutral-800 bg-black/50 backdrop-blur-md sticky top-0 z-50"
+      class="py-4 border-b-[.5px] border-b-neutral-800 bg-black/50 backdrop-blur-md sticky top-0 z-50 opacity-0"
     >
       <nav class="md:max-w-[86%] mx-auto px-4 lg:px-0 bg-transparent">
         <div class="flex justify-between items-center">
-          <!-- LEFT : LOGO + DESKTOP MENU -->
-
           <div class="flex items-center space-x-4 font-base">
             <a class="flex items-center group" href="../">
               <img
-                class="w-10 lg:w-12 mr-1 transition-transform group-hover:scale-105"
+                class="w-10 lg:w-12 mr-1 transition-transform group-hover:scale-105 rounded-full"
                 src="../assets/KF-logo.jpg"
                 alt="Kepto Brand Logo"
                 onerror="this.style.display = 'none'"
               />
               <span
-                class="relative pr-6 text-xl mb-3 lg:text-2xl font-bold leading-tight"
+                class="relative pr-6 text-xl mb-3 lg:text-2xl font-bold leading-tight text-white"
               >
                 KEPTO<br /><span
                   class="absolute top-[75%] text-sm tracking-widest text-neutral-400 group-hover:text-lime-300 transition-colors"
@@ -57,7 +78,7 @@
               </span>
             </a>
 
-            <!-- DESKTOP MENU -->
+            <!-- Desktop menu -->
             <ul class="hidden lg:flex items-center space-x-8 ml-8">
               <li>
                 <a
@@ -88,7 +109,7 @@
                 </a>
               </li>
 
-              <!-- DROPDOWN MENU ITEM -->
+              <!-- Dropdown item -->
               <li class="relative group">
                 <a
                   class="hover:text-lime-300 duration-300 cursor-pointer flex items-center gap-1 text-sm font-medium tracking-wide"
@@ -100,7 +121,6 @@
                 </a>
 
                 <!-- DROPDOWN CONTENT -->
-                <!-- 'pt-4' creates an invisible bridge so mouse doesn't disconnect -->
                 <div
                   class="absolute left-0 top-full pt-4 w-56 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 transform translate-y-2 group-hover:translate-y-0"
                 >
@@ -109,7 +129,7 @@
                   >
                     <a
                       href="./privacyPolicy.html"
-                      class="px-4 py-3 text-sm text-neutral-300 hover:text-lime-300 hover:bg-white/5 rounded-lg transition-colors flex items-center justify-between group/item"
+                      class="px-4 py-3 text-sm hover:text-lime-300 hover:bg-white/5 rounded-lg transition-colors flex items-center justify-between group/item"
                     >
                       Privacy Policy
                       <i
@@ -119,7 +139,7 @@
 
                     <a
                       href="./refund&CancellationPolicy.html"
-                      class="px-4 py-3 text-sm text-neutral-300 hover:text-lime-300 hover:bg-white/5 rounded-lg transition-colors flex items-center justify-between group/item"
+                      class="px-4 py-3 text-sm hover:text-lime-300 hover:bg-white/5 rounded-lg transition-colors flex items-center justify-between group/item"
                     >
                       Refund & Cancellation Policy
                       <i
@@ -128,7 +148,7 @@
                     </a>
                     <a
                       href="./paymentPolicy.html"
-                      class="px-4 py-3 text-sm text-neutral-300 hover:text-lime-300 hover:bg-white/5 rounded-lg transition-colors flex items-center justify-between group/item"
+                      class="px-4 py-3 text-sm hover:text-lime-300 hover:bg-white/5 rounded-lg transition-colors flex items-center justify-between group/item"
                     >
                       Payment Policy
                       <i
@@ -137,7 +157,7 @@
                     </a>
                     <a
                       href="./AML&CFTPolicy.html"
-                      class="px-4 py-3 text-sm text-neutral-300 hover:text-lime-300 hover:bg-white/5 rounded-lg transition-colors flex items-center justify-between group/item"
+                      class="px-4 py-3 text-sm hover:text-lime-300 hover:bg-white/5 rounded-lg transition-colors flex items-center justify-between group/item"
                     >
                       AML & CFT Policy
                       <i
@@ -146,7 +166,7 @@
                     </a>
                     <a
                       href="./dataSecurity&CompliancePolicy.html"
-                      class="px-4 py-3 text-sm text-neutral-300 hover:text-lime-300 hover:bg-white/5 rounded-lg transition-colors flex items-center justify-between group/item"
+                      class="px-4 py-3 text-sm hover:text-lime-300 hover:bg-white/5 rounded-lg transition-colors flex items-center justify-between group/item"
                     >
                       Data Security & Compliance Policy
                       <i
@@ -155,20 +175,18 @@
                     </a>
                     <a
                       href="./kycPolicy.html"
-                      class="px-4 py-3 text-sm text-neutral-300 hover:text-lime-300 hover:bg-white/5 rounded-lg transition-colors flex items-center justify-between group/item"
+                      class="px-4 py-3 text-sm hover:text-lime-300 hover:bg-white/5 rounded-lg transition-colors flex items-center justify-between group/item"
                     >
                       KYC (Know Your Customer) Policy
-
                       <i
                         class="ri-arrow-right-s-line opacity-0 -translate-x-2 group-hover/item:opacity-100 group-hover/item:translate-x-0 transition-all text-lime-300"
                       ></i>
                     </a>
                     <a
                       href="./grievanceRedressalPolicy.html"
-                      class="px-4 py-3 text-sm text-neutral-300 hover:text-lime-300 hover:bg-white/5 rounded-lg transition-colors flex items-center justify-between group/item"
+                      class="px-4 py-3 text-sm hover:text-lime-300 hover:bg-white/5 rounded-lg transition-colors flex items-center justify-between group/item"
                     >
                       Grievance Redressal Policy
-
                       <i
                         class="ri-arrow-right-s-line opacity-0 -translate-x-2 group-hover/item:opacity-100 group-hover/item:translate-x-0 transition-all text-lime-300"
                       ></i>
@@ -179,7 +197,7 @@
 
               <li>
                 <a
-                  class="bg-white text-black px-5 py-2 rounded-full font-semibold hover:bg-lime-300 hover:scale-105 transition-all duration-300 text-sm"
+                  class="bg-lime-300 text-black px-5 py-2 rounded-full font-bold hover:bg-white hover:scale-105 transition-all duration-300 text-sm"
                   href="./contactUs.html"
                   >Contact Us
                 </a>
@@ -187,24 +205,22 @@
             </ul>
           </div>
 
-          <!-- RIGHT : BUTTON + MOBILE MENU ICON -->
+          <!-- Right : Button plus mobile menu icon -->
           <div class="flex items-center">
-            <!-- MOBILE MENU ICON -->
+          <!-- Mobile menu icon -->
             <button id="menuBtn" class="text-3xl lg:hidden ml-4 text-white">
               <i class="ri-menu-fold-fill"></i>
             </button>
           </div>
         </div>
 
-        <!-- MOBILE DROPDOWN MENU -->
+<!-- Mobile dropdown menu -->
         <div
           id="mobileMenu"
           class="hidden flex-col space-y-4 lg:hidden py-6 pl-4 border-t border-neutral-800 mt-4 bg-neutral-900/50 rounded-b-xl"
         >
           <a href="/" class="block hover:text-lime-300">Home</a>
-          <a href="./aboutUs.html" class="block hover:text-lime-300"
-            >About Us</a
-          >
+          <a href="./aboutUs.html" class="block text-lime-300">About Us</a>
           <a href="./services.html" class="block hover:text-lime-300"
             >Services</a
           >
@@ -212,44 +228,43 @@
             >Terms & Conditions</a
           >
 
-          <!-- Mobile Submenu -->
           <div class="space-y-2">
-            <div class="text-neutral-400 text-sm uppercase tracking-wider mb-2">
+            <div class="text-sm uppercase tracking-wider mb-2 font-semibold">
               Policies
             </div>
             <a
               href="./privacyPolicy.html"
-              class="block pl-4 text-sm text-neutral-300 hover:text-lime-300 border-l border-neutral-700"
+              class="block pl-4 text-sm hover:text-lime-300 border-l border-neutral-700"
               >Privacy Policy</a
             >
             <a
               href="./refundCancellationPolicy.html"
-              class="block pl-4 text-sm text-neutral-300 hover:text-lime-300 border-l border-neutral-700"
+              class="block pl-4 text-sm hover:text-lime-300 border-l border-neutral-700"
               >Refund & Cancellation Policy</a
             >
             <a
               href="./paymentPolicy.html"
-              class="block pl-4 text-sm text-neutral-300 hover:text-lime-300 border-l border-neutral-700"
+              class="block pl-4 text-sm hover:text-lime-300 border-l border-neutral-700"
               >Payment Policy</a
             >
             <a
               href="./AML&CFTPolicy.html"
-              class="block pl-4 text-sm text-neutral-300 hover:text-lime-300 border-l border-neutral-700"
+              class="block pl-4 text-sm hover:text-lime-300 border-l border-neutral-700"
               >AML & CFT Policy</a
             >
             <a
               href="./dataSecurity&CompliancePolicy.html"
-              class="block pl-4 text-sm text-neutral-300 hover:text-lime-300 border-l border-neutral-700"
+              class="block pl-4 text-sm hover:text-lime-300 border-l border-neutral-700"
               >Data Security & Compliance Policy</a
             >
             <a
               href="./kycPolicy.html"
-              class="block pl-4 text-sm text-neutral-300 hover:text-lime-300 border-l border-neutral-700"
+              class="block pl-4 text-sm hover:text-lime-300 border-l border-neutral-700"
               >KYC (Know Your Customer) Policy</a
             >
             <a
               href="./grievanceRedressalPolicy.html"
-              class="block pl-4 text-sm text-neutral-300 hover:text-lime-300 border-l border-neutral-700"
+              class="block pl-4 text-sm hover:text-lime-300 border-l border-neutral-700"
               >Grievance Redressal Policy</a
             >
           </div>
@@ -260,216 +275,38 @@
         </div>
       </nav>
     </section>
+
     <!-- Main -->
-    <section class="md:py-12 pb-10 rounded-2xl bg-black">
-      <div class="md:max-w-[86%] mx-auto px-4 py-6">
-        <main
-          class="flex items-center justify-center px-2 sm:px-4 pt-20 overflow-hidden"
-        >
-          <!-- Single Glassmorphism Div -->
-          <div
-            class="relative w-full bg-neutral-900/60 backdrop-blur-2xl border border-white/10 rounded-[2.5rem] shadow-2xl p-4 sm:p-8 md:p-16 text-center z-10 overflow-hidden"
+
+    <div class="overflow-hidden bg-black py-6 md:py-14 pt-20">
+      <div class="mx-auto px-6 w-[95%] md:max-w-[86%] lg:px-8">
+        <div class="max-w-5xl intro-section lg:w-[75%]">
+          <p
+            class="text-base/7 font-mono font-semibold text-lime-300 tracking-widest uppercase py-2"
           >
-            <!-- Decorative top highlight -->
-            <div
-              class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-lime-500/50 to-transparent"
-            ></div>
+            // About us
+          </p>
+          <h2
+            class="mt-6 text-3xl sm:text-4xl font-semibold tracking-tight text-white md:text-5xl"
+          >
+            Introduction
+          </h2>
+          <p class="mt-6 text-xl/8 text-neutral-400">
+            <a href="/" class="text-lime-300">Kepto Fintech</a> is a forward
+            thinking fintech company delivering secure, scalable, and innovation
+            driven digital solutions. We help enterprises, banks, NBFCs, and
+            technology led businesses across India streamline payments, customer
+            operations, and digital workflows.
+          </p>
+        </div>
 
-            <!-- Content -->
-            <h1
-              class="text-3xl md:text-4xl xl:text-5xl font-base leading-tight text-center py-4 overflow-hidden"
-            >
-              <span>About </span>
-              <span class="text-lime-300">Us </span>
-            </h1>
-
-            <div
-              class="w-24 h-1 bg-neutral-800 mx-auto rounded-full mb-10"
-            ></div>
-
-            <!-- Placeholder for your content -->
-            <div
-              class="text-left space-y-6 text-neutral-300 leading-relaxed font-light"
-            >
-              <p class="text-white">
-                <a href="/" class="text-lime-300 font-semibold"
-                  >Kepto Fintech Pvt. Ltd.</a
-                >
-                is a forward-thinking financial technology company dedicated to
-                building Secure, Scalable and Innovation-driven digital
-                solutions for the modern financial ecosystem. Established with a
-                mission to simplify and strengthen the way organizations manage
-                Payments, Customer operations and Digital workflows. Kepto
-                Fintech has emerged as a trusted partner for Enterprises, Banks,
-                NBFCs and technology-led businesses across India.
-              </p>
-
-              <p class="text-white">
-                We operate at the intersection of Technology, Regulatory
-                compliance and Financial services, enabling our clients to
-                deliver seamless digital experiences to their customers while
-                maintaining the highest standards of security and operational
-                efficiency.
-              </p>
-
-              <h1
-                class="text-3xl md:text-4xl xl:text-5xl font-base leading-tight text-start py-4 overflow-hidden"
-              >
-                <span>Who We </span>
-                <span class="text-lime-300">Are </span>
-              </h1>
-
-              <p class="text-white">
-                At
-                <a href="/" class="text-lime-300 font-semibold"
-                  >Kepto Fintech</a
-                >
-                , we are more than a software provider—we are a technology
-                partner committed to enabling digital transformation. Our team
-                brings together industry experts, software architects,
-                compliance professionals and fintech innovators who work
-                collaboratively to build solutions that are Reliable, Fast and
-                Compliant with evolving regulatory frameworks.
-              </p>
-              <p class="text-white">
-                As a verified BBPS Agent Institution, recognized under
-                <span class="text-lime-300 font-medium"
-                  >NPCI’s Bharat Bill Payment System</span
-                >
-                , we deliver bill payment solutions that adhere to the strictest
-                industry standards. Our commitment to transparency, data
-                security and operational excellence has positioned us as a
-                trusted fintech enabler for organizations seeking sustainable
-                digital growth.
-              </p>
-
-              <h1
-                class="text-3xl md:text-4xl xl:text-5xl font-base leading-tight text-start py-4 overflow-hidden"
-              >
-                <span>What We </span>
-                <span class="text-lime-300">Do </span>
-              </h1>
-
-              <p class="text-white">
-                We develop and deliver end-to-end digital finance solutions
-                including:
-              </p>
-
-              <h1
-                class="text-2xl md:text-3xl xl:text-4xl font-base leading-tight text-start py-4 overflow-hidden"
-              >
-                <span class="text-lime-300"
-                  >1. BBPS Bill Payment Infrastructure
-                </span>
-              </h1>
-
-              <p class="text-white">
-                We provide Secure, Real-time and Fully compliant bill payment
-                solutions across a wide range of categories empowering
-                businesses to extend BBPS services to their customers with
-                confidence and reliability.
-              </p>
-
-              <h1
-                class="text-2xl md:text-3xl xl:text-4xl font-base leading-tight text-start py-4 overflow-hidden"
-              >
-                <span class="text-lime-300">
-                  2. Custom Payment Architecture for Enterprises
-                </span>
-              </h1>
-
-              <p class="text-white">
-                Our customized payment platforms are designed to support diverse
-                and complex business models. From multi-mode payment flows to
-                automated reconciliation and compliance tracking, we build
-                systems that enable seamless, large-scale transaction
-                processing.
-              </p>
-
-              <h1
-                class="text-2xl md:text-3xl xl:text-4xl font-base leading-tight text-start py-4 overflow-hidden"
-              >
-                <span class="text-lime-300">
-                  3. CRM Solutions for Banks & NBFCs
-                </span>
-              </h1>
-
-              <p class="text-white">
-                We offer intelligent Customer Relationship Management Systems
-                tailored for financial institutions. Our CRM platforms support
-                Lead management, Loan workflow automation, KYC compliance and
-                operational monitoring—helping institutions optimize internal
-                processes and drive customer satisfaction.
-              </p>
-
-              <h1
-                class="text-2xl md:text-3xl xl:text-4xl font-base leading-tight text-start py-4 overflow-hidden"
-              >
-                <span class="text-lime-300">
-                  4. Advanced Invoicing & Billing Systems
-                </span>
-              </h1>
-
-              <p class="text-white">
-                Our invoicing solutions streamline billing operations with GST
-                compliance, automated reminders, smart payment links, financial
-                reporting and workflow management tools for modern businesses.
-              </p>
-
-              <h1
-                class="text-3xl md:text-4xl xl:text-5xl font-base leading-tight text-start py-4 overflow-hidden"
-              >
-                <span>Our </span>
-                <span class="text-lime-300">Approach </span>
-              </h1>
-
-              <p class="text-white">
-                Kepto Fintech follows a Client-centric and Technology-first
-                approach. Every solution we build reflects:
-              </p>
-
-              <p class="text-lime-300">
-                - Enterprise-grade security and data protection
-                <br />
-                - Robust system architecture for high availability
-                <br />
-                - Customizable modules tailored to client needs
-                <br />
-                - Scalable design suitable for future growth
-                <br />
-                - Strong compliance alignment with RBI, NPCI & industry
-                standards
-              </p>
-
-              <p class="text-white">
-                We believe that technology should simplify operations—not
-                complicate them. Our platforms are designed to be Intuitive,
-                Stable and easily integrated into any existing business
-                environment.
-              </p>
-
-              <h1
-                class="text-3xl md:text-4xl xl:text-5xl font-base leading-tight text-start py-4 overflow-hidden"
-              >
-                <span>Our </span>
-                <span class="text-lime-300">Vision </span>
-              </h1>
-
-              <p class="text-white">
-                To become a leading fintech technology provider by delivering
-                next-generation digital financial solutions that empower
-                Businesses, Financial institutions and Service providers across
-                India and beyond
-              </p>
-
-              <h1
-                class="text-3xl md:text-4xl xl:text-5xl font-base leading-tight text-start py-4 overflow-hidden"
-              >
-                <span>Our </span>
-                <span class="text-lime-300">Mission </span>
-              </h1>
-
-              <p class="text-lime-300">
+        <section class="mt-10 grid grid-cols-1 lg:grid-cols-2 lg:gap-x-12">
+          <div class="lg:pr-8 mission-content">
+            <div class="mb-10">
+              <h2 class="text-3xl font-semibold tracking-tight text-white">
+                Our <span class="text-lime-300">Mission</span>
+              </h2>
+              <p class="text-neutral-400 mt-6 text-lg leading-8">
                 - To build Secure, Reliable and Compliant fintech ecosystems
                 <br />
                 - To enable digital payment transformation for enterprises and
@@ -479,252 +316,791 @@
                 - To continuously innovate and evolve with global financial
                 trends
               </p>
-
-              <h1
-                class="text-3xl md:text-4xl xl:text-5xl font-base leading-tight text-start py-4 overflow-hidden"
-              >
-                <span>Why Choose </span>
-                <span class="text-lime-300">Kepto Fintech? </span>
-              </h1>
-
-              <p class="text-lime-300">
-                - Verified BBPS Agent Institution under
-                <a href="https://www.npci.org.in/">NPCI</a> <br />
-                - Strong expertise in financial software engineering <br />
-                - High-security, high-availability digital platforms <br />
-                - End-to-end support from integration to deployment <br />
-                - Proven track record across multiple industries <br />
-                - Custom-built solutions tailored for complex enterprise needs
-                <br />
-              </p>
-
-              <h1
-                class="text-3xl md:text-4xl xl:text-5xl font-base leading-tight text-start py-4 overflow-hidden"
-              >
-                <span>Our </span>
-                <span class="text-lime-300">Commitment </span>
-              </h1>
-
-              <p class="text-white">
-                At Kepto Fintech Pvt. Ltd., we are committed to shaping the
-                future of digital finance. We strive to deliver solutions that
-                are technologically advanced, operationally efficient and
-                aligned with the goals of our clients. Whether it is payment
-                automation, customer management or digital billing, we aim to
-                empower organizations with tools that simplify processes and
-                unlock new opportunities for growth.
-              </p>
-              <br />
-              <a href="mailto:support@keptofintech.com" class="text-white">
-                <span class="text-lime-300 font-semibold">Email : </span
-                >support@keptofintech.com
-              </a>
-              <br />
-              <a href="https://www.keptofintech.com" class="text-white">
-                <span class="text-lime-300 font-semibold">Website : </span
-                >www.keptofintech.com
-              </a>
             </div>
 
-            <!-- Optional: Call to Action inside the glass card -->
-            <div class="mt-12 pt-8 border-t border-white/20">
-              <a
-                href="./contactUs.html"
-                class="inline-flex items-center gap-2 text-white hover:text-lime-300 transition-colors font-medium group"
+            <div>
+              <h2
+                class="text-3xl mt-10 font-semibold tracking-tight text-white"
               >
-                Get in touch with us
-                <i
-                  class="ri-arrow-right-line group-hover:translate-x-1 transition-transform"
-                ></i>
+                Our <span class="text-lime-300">Approach</span>
+              </h2>
+              <p class="text-neutral-400 mt-6 text-lg leading-8">
+                Kepto Fintech follows a Client centric and Technology first
+                approach. Every solution we build reflects:
+              </p>
+              <p class="text-neutral-400 mt-6 text-lg leading-8">
+                - Enterprise level security and data protection
+                <br />
+                - Robust system architecture for high availability <br />
+                - Customizable modules tailored to client needs <br />
+                - Scalable design suitable for future growth <br />
+                - Strong compliance alignment with
+                <a href="https://rbi.org.in/" class="text-lime-300">RBI</a>,
+                <a href="https://www.npci.org.in/" class="text-lime-300"
+                  >NPCI</a
+                >
+                & industry standards
+              </p>
+              <p class="text-neutral-400 mt-6 text-lg leading-8">
+                We believe that technology should simplify operations not
+                complicate them. Our platforms are designed to be Intuitive,
+                Stable and easily integrated into any existing business
+                environment.
+              </p>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-10 pt-10 lg:pt-0">
+            <div class="image-grid overflow-hidden w-full">
+              <div class="grid grid-cols-2 gap-4 sm:gap-6 lg:gap-8">
+                <div
+                  class="relative aspect-square overflow-hidden rounded-xl bg-neutral-900 border border-white/10 shadow-2xl shadow-lime-300/5"
+                >
+                  <img
+                    src="../assets/vidit_sir.jpeg"
+                    alt=""
+                    class="absolute inset-0 w-full h-full object-cover opacity-80 hover:opacity-100 transition-opacity duration-500"
+                  />
+                </div>
+
+                <div
+                  class="relative aspect-square overflow-hidden rounded-xl bg-neutral-900 border border-white/10 shadow-2xl shadow-lime-300/5 lg:mt-12"
+                >
+                  <img
+                    src="../assets/developer.jpeg"
+                    alt=""
+                    class="absolute inset-0 w-full h-full object-cover opacity-80 hover:opacity-100 transition-opacity duration-500"
+                  />
+                </div>
+
+                <div
+                  class="relative aspect-square overflow-hidden rounded-xl bg-neutral-900 border border-white/10 shadow-2xl shadow-lime-300/5"
+                >
+                  <img
+                    src="../assets/developer3.jpeg"
+                    alt=""
+                    class="absolute inset-0 w-full h-full object-cover opacity-80 hover:opacity-100 transition-opacity duration-500"
+                  />
+                </div>
+
+                <div
+                  class="relative aspect-square overflow-hidden rounded-xl bg-neutral-900 border border-white/10 shadow-2xl shadow-lime-300/5 lg:mt-12"
+                >
+                  <img
+                    src="../assets/developer4.jpeg"
+                    alt=""
+                    class="absolute inset-0 w-full h-full object-cover opacity-80 hover:opacity-100 transition-opacity duration-500"
+                  />
+                </div>
+              </div>
+            </div>
+
+            <div class="lg:mt-6">
+              <h2 class="text-3xl font-semibold tracking-tight text-white">
+                Our <span class="text-lime-300">Vision</span>
+              </h2>
+              <p class="text-neutral-400 mt-6 text-lg leading-8">
+                To become a leading fintech technology provider by delivering
+                next generation digital financial solutions that empower
+                Businesses, Financial institutions and Service providers across
+                India and beyond.
+              </p>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <!-- Who We Are -->
+
+    <div class="bg-black py-6 md:py-14 who-we-are-section">
+      <div class="mx-auto w-[95%] md:max-w-[86%] px-6 lg:px-8">
+        <div class="mx-auto">
+          <h2
+            class="mt-6 text-3xl sm:text-4xl md:text-5xl font-semibold tracking-tight text-white"
+          >
+            Who We <span class="text-lime-300">Are</span>
+          </h2>
+          <div class="mt-6 text-base/7 text-neutral-400">
+            <div>
+              <p class="mt-6 text-xl/8 text-neutral-400">
+                At <a href="/" class="text-lime-300">Kepto Fintech</a> , we are
+                more than a software provider we are a technology partner
+                committed to enabling digital transformation. Our team brings
+                together industry experts, software architects, compliance
+                professionals and fintech innovators who work collaboratively to
+                build solutions that are Reliable, Fast and Compliant with
+                evolving regulatory frameworks.
+              </p>
+              <p class="mt-6 text-xl/8 text-neutral-400">
+                As a verified BBPS Agent Institution, recognized under NPCI’s
+                Bharat Bill Payment System, we deliver bill payment solutions
+                that adhere to the strictest industry standards. Our commitment
+                to transparency, data security and operational excellence has
+                positioned us as a trusted fintech enabler for organizations
+                seeking sustainable digital growth.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- What We Do -->
+
+    <section class="py-6 md:py-14">
+      <div class="w-[95%] md:max-w-[86%] mx-auto px-6">
+        <div class="what-we-do-header">
+          <h2
+            class="mt-6 text-3xl sm:text-4xl md:text-5xl font-semibold tracking-tight text-white"
+          >
+            What We
+            <span class="text-lime-300">Do</span>
+          </h2>
+        </div>
+        <div class="mt-6 text-base/7 text-neutral-400 pb-14 what-we-do-header">
+          <p class="mt-6 text-xl/8 text-neutral-400">
+            We develop and deliver end-to-end digital finance solutions
+            including:
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 what-we-do-grid">
+          <div
+            class="p-8 rounded-3xl bg-[#0a0a0a] border border-white/10 relative overflow-hidden"
+          >
+            <div
+              class="absolute top-0 right-0 w-32 h-32 bg-lime-300/5 rounded-full blur-[50px] -mr-10 -mt-10"
+            ></div>
+
+            <div class="relative z-10">
+              <div class="flex justify-between items-start mb-6">
+                <div
+                  class="w-12 h-12 rounded-lg bg-lime-300/10 flex items-center justify-center text-lime-300 border border-lime-300/20"
+                >
+                  <i class="ri-flashlight-fill text-2xl"></i>
+                </div>
+              </div>
+
+              <h3 class="text-2xl font-bold text-white mb-3">
+                BBPS Bill Payment
+              </h3>
+              <p class="text-neutral-400 text-sm leading-relaxed mb-6">
+                We provide Secure, Real time and Fully compliant bill payment
+                solutions across a wide range of categories empowering
+                businesses to extend BBPS services to their customers with
+                confidence and reliability.
+              </p>
+
+              <div class="flex gap-2">
+                <span
+                  class="px-2 py-1 rounded bg-white/5 border border-white/10 text-[10px] text-lime-300 font-mono"
+                  >100% UPTIME</span
+                >
+                <span
+                  class="px-2 py-1 rounded bg-white/5 border border-white/10 text-[10px] text-lime-300 font-mono"
+                  >NPCI CERTIFIED</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="p-8 rounded-3xl bg-[#0a0a0a] border border-white/10 relative overflow-hidden"
+          >
+            <div
+              class="absolute top-0 right-0 w-32 h-32 bg-lime-300/5 rounded-full blur-[50px] -mr-10 -mt-10"
+            ></div>
+
+            <div class="relative z-10">
+              <div class="flex justify-between items-start mb-6">
+                <div
+                  class="w-12 h-12 rounded-lg bg-lime-300/10 flex items-center justify-center text-lime-300 border border-lime-300/20"
+                >
+                  <i class="ri-cpu-line text-2xl"></i>
+                </div>
+              </div>
+
+              <h3 class="text-2xl font-bold text-white mb-3">
+                Custom Payment Architecture For Enterprises
+              </h3>
+              <p class="text-neutral-400 text-sm leading-relaxed mb-6">
+                End-to-end custom payment ecosystems for enterprises. Includes
+                multi mode integration (UPI, Cards, Netbanking) and automated
+                reconciliation workflows.
+              </p>
+
+              <div class="flex gap-2">
+                <span
+                  class="px-2 py-1 rounded bg-white/5 border border-white/10 text-[10px] text-lime-300 font-mono"
+                  >AUTO-RECONCILIATION</span
+                >
+                <span
+                  class="px-2 py-1 rounded bg-white/5 border border-white/10 text-[10px] text-lime-300 font-mono"
+                  >SCALABLE</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="p-8 rounded-3xl bg-[#0a0a0a] border border-white/10 relative overflow-hidden"
+          >
+            <div
+              class="absolute top-0 right-0 w-32 h-32 bg-lime-300/5 rounded-full blur-[50px] -mr-10 -mt-10"
+            ></div>
+
+            <div class="relative z-10">
+              <div class="flex justify-between items-start mb-6">
+                <div
+                  class="w-12 h-12 rounded-lg bg-lime-300/10 flex items-center justify-center text-lime-300 border border-lime-300/20"
+                >
+                  <i class="ri-user-settings-line text-2xl"></i>
+                </div>
+              </div>
+
+              <h3 class="text-2xl font-bold text-white mb-3">
+                CRM Solutions for Banks & NBFCs
+              </h3>
+              <p class="text-neutral-400 text-sm leading-relaxed mb-6">
+                Intelligent CRM solutions for financial institutions, supporting
+                lead management, loan automation, KYC compliance, and
+                operational monitoring to improve efficiency and customer
+                experience.
+              </p>
+
+              <div class="flex gap-2">
+                <span
+                  class="px-2 py-1 rounded bg-white/5 border border-white/10 text-[10px] text-lime-300 font-mono"
+                  >KYC MODULE</span
+                >
+                <span
+                  class="px-2 py-1 rounded bg-white/5 border border-white/10 text-[10px] text-lime-300 font-mono"
+                  >LEAD TRACKING</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="p-8 rounded-3xl bg-[#0a0a0a] border border-white/10 relative overflow-hidden"
+          >
+            <div
+              class="absolute top-0 right-0 w-32 h-32 bg-lime-300/5 rounded-full blur-[50px] -mr-10 -mt-10"
+            ></div>
+
+            <div class="relative z-10">
+              <div class="flex justify-between items-start mb-6">
+                <div
+                  class="w-12 h-12 rounded-lg bg-lime-300/10 flex items-center justify-center text-lime-300 border border-lime-300/20"
+                >
+                  <i class="ri-file-list-3-line text-2xl"></i>
+                </div>
+              </div>
+
+              <h3 class="text-2xl font-bold text-white mb-3">
+                Smart Invoicing
+              </h3>
+              <p class="text-neutral-400 text-sm leading-relaxed mb-6">
+                Our invoicing solutions streamline billing operations with GST
+                compliance, automated reminders, smart payment links, financial
+                reporting and workflow management tools for modern businesses.
+              </p>
+
+              <div class="flex gap-2">
+                <span
+                  class="px-2 py-1 rounded bg-white/5 border border-white/10 text-[10px] text-lime-300 font-mono"
+                  >GST READY</span
+                >
+                <span
+                  class="px-2 py-1 rounded bg-white/5 border border-white/10 text-[10px] text-lime-300 font-mono"
+                  >SMART LINKS</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Kepto FIntech -->
+
+    <section
+      id="about"
+      class="py-6 md:py-14 bg-neutral-900/10 border-t border-white/5 relative overflow-hidden"
+    >
+      <div class="w-[95%] md:max-w-[86%] mx-auto px-6 relative z-10">
+        <div class="pb-14 why-us-header">
+          <h2
+            class="mt-6 text-3xl sm:text-4xl md:text-5xl font-semibold tracking-tight text-white"
+          >
+            Why Choose <span class="text-lime-300">Kepto Fintech</span>
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 why-us-grid">
+          <div
+            class="p-6 rounded-2xl border border-white/10 bg-[#0a0a0a] hover:bg-white/5 transition-colors text-center group"
+          >
+            <div
+              class="w-12 h-12 mx-auto bg-lime-300/10 rounded-full flex items-center justify-center mb-4 text-lime-300 group-hover:scale-110 transition-transform"
+            >
+              <svg
+                class="w-6 h-6"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"
+                />
+              </svg>
+            </div>
+            <h3 class="text-lg font-bold text-white mb-4">Trust & Expertise</h3>
+            <ul
+              class="text-sm text-neutral-400 space-y-2 text-left list-disc pl-4"
+            >
+              <li>Verified BBPS Agent Institution under NPCI</li>
+              <li>Strong expertise in financial software engineering</li>
+            </ul>
+          </div>
+
+          <div
+            class="p-6 rounded-2xl border border-white/10 bg-[#0a0a0a] hover:bg-white/5 transition-colors text-center group"
+          >
+            <div
+              class="w-12 h-12 mx-auto bg-lime-300/10 rounded-full flex items-center justify-center mb-4 text-lime-300 group-hover:scale-110 transition-transform"
+            >
+              <svg
+                class="w-6 h-6"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M12 15v2m-6 4h22a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"
+                />
+              </svg>
+            </div>
+            <h3 class="text-lg font-bold text-white mb-4">
+              Robust Architecture
+            </h3>
+            <ul
+              class="text-sm text-neutral-400 space-y-2 text-left list-disc pl-4"
+            >
+              <li>High-security, high-availability digital platforms</li>
+              <li>
+                Custom-built solutions tailored for complex enterprise needs
+              </li>
+            </ul>
+          </div>
+
+          <div
+            class="p-6 rounded-2xl border border-white/10 bg-[#0a0a0a] hover:bg-white/5 transition-colors text-center group"
+          >
+            <div
+              class="w-12 h-12 mx-auto bg-lime-300/10 rounded-full flex items-center justify-center mb-4 text-lime-300 group-hover:scale-110 transition-transform"
+            >
+              <svg
+                class="w-6 h-6"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M13 10V3L4 14h7v7l9-11h-7z"
+                />
+              </svg>
+            </div>
+            <h3 class="text-lg font-bold text-white mb-4">
+              Operational Excellence
+            </h3>
+            <ul
+              class="text-sm text-neutral-400 space-y-2 text-left list-disc pl-4"
+            >
+              <li>End-to-end support from integration to deployment</li>
+              <li>Proven track record across multiple industries</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Commitment -->
+
+    <section class="bg-black commitment-section">
+      <div class="mx-auto w-[95%] md:max-w-[86%] px-6 lg:px-8 py-6 md:py-14">
+        <div class="mx-auto max-w-2xl lg:mx-0 lg:max-w-none">
+          <h2
+            class="mt-6 text-3xl sm:text-4xl md:text-5xl font-semibold tracking-tight text-white"
+          >
+            Our <span class="text-lime-300">Commitment</span>
+          </h2>
+          <div class="mt-6 text-base/7 text-neutral-400">
+            <div>
+              <p class="mt-6 text-xl/8 text-neutral-400">
+                At <a href="/" class="text-lime-300">Kepto Fintech</a>, we are
+                committed to shaping the future of digital finance. We strive to
+                deliver solutions that are technologically advanced,
+                operationally efficient and aligned with the goals of our
+                clients. Whether it is payment automation, customer management
+                or digital billing, we aim to empower organizations with tools
+                that simplify processes and unlock new opportunities for growth.
+              </p>
+              <br />
+              <a
+                href="mailto:support@keptofintech.com"
+                class="text-white hover:text-lime-300 transition-colors"
+              >
+                <span class="text-lime-300 font-semibold">Email : </span>
+                support@keptofintech.com
+              </a>
+              <br />
+              <a
+                href="https://www.keptofintech.com"
+                class="text-white hover:text-lime-300 transition-colors"
+              >
+                <span class="text-lime-300 font-semibold">Website : </span>
+                www.keptofintech.com
               </a>
             </div>
           </div>
-        </main>
+        </div>
       </div>
+    </section>
 
-      <!-- Footer -->
+    <!-- Footer -->
 
-      <section class="md:pt-6 rounded-2xl bg-black">
-        <div class="md:max-w-[86%] mx-auto px-4 py-10">
-          <!-- Outer Black Wrapper (already chosen by you) -->
-
-          <!-- Glassmorphism Inner Footer -->
-          <div
-            class="backdrop-blur-xl bg-white/10 border border-white/10 rounded-3xl p-10 md:flex justify-between"
-          >
-            <!-- LEFT SIDE — Links -->
-            <div class="space-y-6">
-              <div>
-                <h3 class="text-white text-xl font-semibold mb-3">Company</h3>
-                <ul class="space-y-2 text-gray-300">
-                  <li>
-                    <a
-                      href="./aboutUs.html"
-                      class="hover:text-lime-300 transition"
-                      aria-label="Read more about Kepto Fintech company"
-                      >About Us</a
-                    >
-                  </li>
-                  <li>
-                    <a
-                      href="./services.html"
-                      class="hover:text-lime-300 transition"
-                      aria-label="Read more about Kepto Fintech company"
-                      >Services</a
-                    >
-                  </li>
-                  <li>
-                    <a
-                      href="./terms&Conditions.html"
-                      class="hover:text-lime-300 transition"
-                      aria-label="Read more about Kepto Fintech company Terms and Conditions"
-                      >Terms & Conditions</a
-                    >
-                  </li>
-                  <li>
-                    <a
-                      href="./privacyPolicy.html"
-                      class="hover:text-lime-300 transition"
-                      aria-label="Read more about Kepto Fintech company Privacy Policies"
-                      >Privacy Policy</a
-                    >
-                  </li>
-                  <li>
-                    <a
-                      href="./contactUs.html"
-                      class="hover:text-lime-300 transition"
-                      aria-label="Reach us via"
-                      >Contact Us</a
-                    >
-                  </li>
-                </ul>
-              </div>
-            </div>
-            <div class="mt-10 md:mt-0">
-              <h3 class="text-white text-xl font-semibold mb-3">Services</h3>
+    <section class="md:pt-6 rounded-2xl bg-black">
+      <div class="w-[95%] lg:max-w-[86%] mx-auto py-6 md:py-14">
+        <div
+          class="backdrop-blur-xl bg-white/10 border border-white/10 rounded-3xl p-10 flex flex-col md:flex-row items-start justify-between gap-10"
+        >
+          <div class="mt-10 md:mt-0">
+            <div>
+              <h3 class="text-white text-xl font-semibold mb-3">Company</h3>
               <ul class="space-y-2 text-gray-300">
                 <li>
                   <a
-                    href="./electricityBillPayment.html"
+                    href="./aboutUs.html"
                     class="hover:text-lime-300 transition"
-                    aria-label="Check out Electricity payment Service"
-                    >Electricity Bill Payment</a
+                    aria-label="Read more about Kepto Fintech company"
+                    >About Us</a
                   >
                 </li>
                 <li>
                   <a
-                    href="./rentPayment.html"
+                    href="./services.html"
                     class="hover:text-lime-300 transition"
-                    aria-label="Check out Rent payment Service"
-                    >Rent Payment</a
+                    aria-label="Read more about Kepto Fintech company"
+                    >Services</a
                   >
                 </li>
                 <li>
                   <a
-                    href="./dthBillPayment.html"
+                    href="./terms&Conditions.html"
                     class="hover:text-lime-300 transition"
-                    aria-label="Check out DTH Bill Payment Service"
-                    >DTH Bill Payment</a
+                    aria-label="Read more about Kepto Fintech company Terms and Conditions"
+                    >Terms & Conditions</a
                   >
                 </li>
                 <li>
                   <a
-                    href="./gasBillPayment.html"
+                    href="./privacyPolicy.html"
                     class="hover:text-lime-300 transition"
-                    aria-label="Check out Gas payment Service"
-                    >Gas Bill Payment</a
+                    aria-label="Read more about Kepto Fintech company Privacy Policies"
+                    >Privacy Policy</a
                   >
                 </li>
                 <li>
                   <a
-                    href="./creditCardBillPayment.html"
+                    href="./contactUs.html"
                     class="hover:text-lime-300 transition"
-                    aria-label="Check out Credit Card payment Service"
-                    >Credit Card Bill Payment</a
-                  >
-                </li>
-                <li>
-                  <a
-                    href="./broadbandBillPayment.html"
-                    class="hover:text-lime-300 transition"
-                    aria-label="Check out Broadband payment Service"
-                    >Broadband Bill Payment</a
+                    aria-label="Reach us via"
+                    >Contact Us</a
                   >
                 </li>
               </ul>
             </div>
-
-            <!-- RIGHT SIDE — Address -->
-            <div class="mt-10 md:mt-0 max-w-sm">
-              <h3 class="text-white text-xl font-semibold mb-3">Address</h3>
-              <p class="text-neutral-300">
-                306, Coral Group , Sahakar marg , Lal kothi ,<br />
-                Jaipur - 302015, Rajasthan
-
+          </div>
+          <div class="mt-10 md:mt-0">
+            <h3 class="text-white text-xl font-semibold mb-3">Services</h3>
+            <ul class="space-y-2 text-gray-300">
+              <li>
                 <a
-                  href="https://goo.gl/maps/YOUR_MAP_ID_HERE"
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  href="./electricityBillPayment.html"
                   class="hover:text-lime-300 transition"
+                  aria-label="Check out Electricity payment Service"
+                  >Electricity Bill Payment</a
                 >
-                </a>
-              </p>
+              </li>
+              <li>
+                <a
+                  href="./rentPayment.html"
+                  class="hover:text-lime-300 transition"
+                  aria-label="Check out Rent payment Service"
+                  >Rent Payment</a
+                >
+              </li>
+              <li>
+                <a
+                  href="./dthBillPayment.html"
+                  class="hover:text-lime-300 transition"
+                  aria-label="Check out DTH Bill Payment Service"
+                  >DTH Bill Payment</a
+                >
+              </li>
+              <li>
+                <a
+                  href="./gasBillPayment.html"
+                  class="hover:text-lime-300 transition"
+                  aria-label="Check out Gas payment Service"
+                  >Gas Bill Payment</a
+                >
+              </li>
+              <li>
+                <a
+                  href="./creditCardBillPayment.html"
+                  class="hover:text-lime-300 transition"
+                  aria-label="Check out Credit Card payment Service"
+                  >Credit Card Bill Payment</a
+                >
+              </li>
+              <li>
+                <a
+                  href="./broadbandBillPayment.html"
+                  class="hover:text-lime-300 transition"
+                  aria-label="Check out Broadband payment Service"
+                  >Broadband Bill Payment</a
+                >
+              </li>
+            </ul>
+          </div>
 
-              <!-- Social Icons -->
-              <div class="flex space-x-4 mt-6">
-                <a
-                  href="https://www.linkedin.com/company/kepto-fintech"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label="LinkdIn"
-                  class="flex items-center justify-center h-10 w-10 bg-white/10 hover:bg-lime-300 hover:text-black backdrop-blur transition"
-                >
-                  <i class="ri-linkedin-fill text-xl"></i>
-                </a>
-                <a
-                  href="https://x.com/Keptofintech"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label="Twitter"
-                  class="flex items-center justify-center h-10 w-10 bg-white/10 hover:bg-lime-300 hover:text-black backdrop-blur transition"
-                >
-                  <i class="ri-twitter-x-fill text-xl"></i>
-                </a>
-                <a
-                  href="https://www.facebook.com/profile.php?id=61584850254249&mibextid=wwXIfr&rdid=r9wFGU9UbibtsnWn&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F18Cxqm7Ueu%2F%3Fmibextid%3DwwXIfr#"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label="Facebook"
-                  class="flex items-center justify-center h-10 w-10 bg-white/10 hover:bg-lime-300 hover:text-black backdrop-blur transition"
-                >
-                  <i class="ri-facebook-fill text-xl"></i>
-                </a>
+          <div class="mt-10 md:mt-0 max-w-sm">
+            <h3 class="text-white text-xl font-semibold mb-3">Address</h3>
+            <p class="text-neutral-300">
+              306, Coral Group , Sahakar marg , Lal kothi , Jaipur - 302015,
+              Rajasthan
+            </p>
 
-                <a
-                  href="https://www.instagram.com/keptofintech/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label="Instagram"
-                  class="flex items-center justify-center h-10 w-10 bg-white/10 hover:bg-lime-300 hover:text-black backdrop-blur transition"
-                >
-                  <i class="ri-instagram-fill text-xl"></i>
-                </a>
-              </div>
+            <div class="flex space-x-4 mt-6">
+              <a
+                href="https://www.linkedin.com/company/kepto-fintech"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkdIn"
+                class="flex items-center justify-center h-10 w-10 bg-white/10 hover:bg-lime-300 hover:text-black backdrop-blur transition"
+              >
+                <i class="ri-linkedin-fill text-xl"></i>
+              </a>
+              <a
+                href="https://x.com/Keptofintech"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Twitter"
+                class="flex items-center justify-center h-10 w-10 bg-white/10 hover:bg-lime-300 hover:text-black backdrop-blur transition"
+              >
+                <i class="ri-twitter-x-fill text-xl"></i>
+              </a>
+              <a
+                href="https://www.facebook.com/profile.php?id=61584850254249&mibextid=wwXIfr&rdid=r9wFGU9UbibtsnWn&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F18Cxqm7Ueu%2F%3Fmibextid%3DwwXIfr#"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Facebook"
+                class="flex items-center justify-center h-10 w-10 bg-white/10 hover:bg-lime-300 hover:text-black backdrop-blur transition"
+              >
+                <i class="ri-facebook-fill text-xl"></i>
+              </a>
+
+              <a
+                href="https://www.instagram.com/keptofintech/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Instagram"
+                class="flex items-center justify-center h-10 w-10 bg-white/10 hover:bg-lime-300 hover:text-black backdrop-blur transition"
+              >
+                <i class="ri-instagram-fill text-xl"></i>
+              </a>
             </div>
           </div>
-
-          <!-- COPYRIGHT -->
-          <div id="year" class="text-gray-400 mt-6 text-sm">
-            © <span id="currentYear"></span> Kepto Fintech™ Pvt. Ltd. All Rights
-            Reserved.
-          </div>
         </div>
-      </section>
+
+        <div
+          id="year"
+          class="text-gray-400 mt-6 text-sm text-center md:text-left"
+        >
+          © <span id="currentYear"></span> Kepto Fintech™ Pvt. Ltd. All Rights
+          Reserved.
+        </div>
+      </div>
     </section>
 
     <script>
+      // Year Update
       document.getElementById("currentYear").textContent =
         new Date().getFullYear();
+
+      // GSAP Animations
+      document.addEventListener("DOMContentLoaded", (event) => {
+        gsap.registerPlugin(ScrollTrigger);
+
+        // 1. Initial Page Load (Navbar & Intro)
+        const tl = gsap.timeline();
+
+        tl.to("#nav", {
+          y: 0,
+          opacity: 1,
+          duration: 1,
+          ease: "power3.out",
+        }).from(
+          ".intro-section > *",
+          {
+            y: 30,
+            opacity: 0,
+            duration: 0.8,
+            stagger: 0.1,
+            ease: "power3.out",
+          },
+          "-=0.5",
+        );
+
+        // 2. Mission / Vision Section
+        gsap.from(".mission-content > div", {
+          scrollTrigger: {
+            trigger: ".mission-content",
+            start: "top 80%",
+          },
+          y: 40,
+          opacity: 0,
+          duration: 1,
+          stagger: 0.2,
+          ease: "power3.out",
+        });
+
+        // 3. Image Grid (Staggered Reveal)
+        gsap.from(".image-grid > div > div", {
+          scrollTrigger: {
+            trigger: ".image-grid",
+            start: "top 75%",
+          },
+          y: 50,
+          opacity: 0,
+          scale: 0.95,
+          duration: 1,
+          stagger: 0.1,
+          ease: "power3.out",
+        });
+
+        // 4. Who We Are Section
+        gsap.from(".who-we-are-section h2, .who-we-are-section p", {
+          scrollTrigger: {
+            trigger: ".who-we-are-section",
+            start: "top 80%",
+          },
+          y: 30,
+          opacity: 0,
+          duration: 0.8,
+          stagger: 0.1,
+          ease: "power3.out",
+        });
+
+        // 5. What We Do (Header & Staggered Cards)
+        gsap.from(".what-we-do-header", {
+          scrollTrigger: {
+            trigger: ".what-we-do-header",
+            start: "top 85%",
+          },
+          y: 30,
+          opacity: 0,
+          duration: 0.8,
+          ease: "power3.out",
+        });
+
+        gsap.from(".what-we-do-grid > div", {
+          scrollTrigger: {
+            trigger: ".what-we-do-grid",
+            start: "top 80%",
+          },
+          y: 60,
+          opacity: 0,
+          duration: 0.8,
+          stagger: 0.15,
+          ease: "power3.out",
+        });
+
+        // 6. Why Us (Header & Staggered Cards)
+        gsap.from(".why-us-header", {
+          scrollTrigger: {
+            trigger: ".why-us-header",
+            start: "top 85%",
+          },
+          y: 30,
+          opacity: 0,
+          duration: 0.8,
+          ease: "power3.out",
+        });
+
+        gsap.from(".why-us-grid > div", {
+          scrollTrigger: {
+            trigger: ".why-us-grid",
+            start: "top 80%",
+          },
+          y: 50,
+          opacity: 0,
+          duration: 0.8,
+          stagger: 0.15,
+          ease: "power3.out",
+        });
+
+        // 7. Commitment & Footer
+        gsap.from(
+          ".commitment-section h2, .commitment-section p, .commitment-section a",
+          {
+            scrollTrigger: {
+              trigger: ".commitment-section",
+              start: "top 80%",
+            },
+            y: 30,
+            opacity: 0,
+            duration: 0.8,
+            stagger: 0.1,
+            ease: "power3.out",
+          },
+        );
+
+        gsap.from(".footer-section", {
+          scrollTrigger: {
+            trigger: ".footer-section",
+            start: "top 90%",
+          },
+          y: 30,
+          opacity: 0,
+          duration: 1,
+          ease: "power3.out",
+        });
+      });
+
+      const btn1 = document.getElementById("menuBtn");
+      const menu = document.getElementById("mobileMenu");
+
+      btn1.addEventListener("click", () => {
+        menu.classList.toggle("hidden");
+
+        // toggle icon (menu <-> close)
+        btn1.innerHTML = menu.classList.contains("hidden")
+          ? '<i class="ri-menu-fold-fill"></i>'
+          : '<i class="ri-menu-fold-2-fill"></i>';
+      });
     </script>
   </body>
 </html>

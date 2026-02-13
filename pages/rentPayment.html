@@ -11,6 +11,8 @@
 
     <link rel="apple-touch-icon" href="./assets/apple-touch-icon.jpg" />
     <link rel="shortcut icon" href="assets/fav_icon.png" type="image/x-icon" />
+    <link rel="canonical" href="https://keptofintech.com/pages/rentPayment.html" />
+
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css"
@@ -499,6 +501,18 @@
     <script>
       document.getElementById("currentYear").textContent =
         new Date().getFullYear();
+
+        const btn1 = document.getElementById("menuBtn");
+      const menu = document.getElementById("mobileMenu");
+
+      btn1.addEventListener("click", () => {
+        menu.classList.toggle("hidden");
+
+        // toggle icon (menu <-> close)
+        btn1.innerHTML = menu.classList.contains("hidden")
+          ? '<i class="ri-menu-fold-fill"></i>'
+          : '<i class="ri-menu-fold-2-fill"></i>';
+      });
     </script>
   </body>
 </html>

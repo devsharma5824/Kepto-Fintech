@@ -1,3 +1,9 @@
+body::selection {
+  background-color: #bef264;
+  color: #000;
+}
+
+/* BillPayment page css */
 .feature-card {
   background: rgba(255, 255, 255, 0.05);
   border: 1px solid rgba(255, 255, 255, 0.08);
@@ -10,6 +16,8 @@
   border-color: #a3e635;
   transform: translateY(-4px);
 }
+/* Home page css */
+
 /* Hides scrollbar for a cleaner look */
 .no-scrollbar::-webkit-scrollbar {
   display: none;
@@ -57,13 +65,13 @@
 
 /* HTML,Body */
 html {
-  scroll-behavior: smooth;
+  scroll-behavior: auto;
 }
 body {
   background-color: black;
   color: #fff;
   font-family: poppins;
-  scroll-behavior: smooth;
+  scroll-behavior: auto;
   transition: all 0.4s easy;
   overflow-x: hidden;
 }
@@ -73,9 +81,6 @@ nav,
 nav * {
   position: relative;
   z-index: 30;
-}
-section:nth-of-type(2) {
-  margin-top: -5.5rem;
 }
 
 #nav {
@@ -270,3 +275,104 @@ section:nth-of-type(2) {
 .orbit-container-responsive:has(.pointer-events-auto:hover) .fix-rotation-ccw {
   animation-play-state: paused;
 }
+
+/* HOME PAGE */
+/* WHY choose KBILL floating css */
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+@keyframes float-delayed {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-15px);
+  }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+.animate-float-delayed {
+  animation: float-delayed 7s ease-in-out infinite;
+  animation-delay: 1s; /* Starts slightly later for natural feel */
+}
+
+/* Responsive about us PAGE */
+
+
+/* ---------- INTRO SECTION ---------- */
+@media (max-width: 1024px) {
+  .intro-section {
+    max-width: 100%;
+  }
+}
+
+/* ---------- MISSION / CONTENT STACKING ---------- */
+@media (max-width: 1024px) {
+  .mission-content {
+    padding-right: 0;
+  }
+}
+
+/* ---------- IMAGE GRID RESPONSIVENESS ---------- */
+@media (max-width: 1024px) {
+  .image-grid {
+    margin-top: 3rem;
+  }
+
+  .image-grid .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .image-grid .-mt-8,
+  .image-grid .lg\\:-mt-40 {
+    margin-top: 0 !important;
+  }
+}
+
+@media (max-width: 640px) {
+  .image-grid .grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+}
+
+/* ---------- TEXT SCALING FIX ---------- */
+@media (max-width: 768px) {
+  h2 {
+    line-height: 1.25;
+  }
+
+  p {
+    font-size: 1rem;
+    line-height: 1.75;
+  }
+}
+
+/* ---------- WHAT WE DO GRID ---------- */
+@media (max-width: 768px) {
+  .what-we-do-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/* ---------- WHY US GRID ---------- */
+@media (max-width: 768px) {
+  .why-us-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .why-us-grid ul {
+    padding-left: 1rem;
+  }
+}
+

@@ -13,6 +13,8 @@
       href="../assets/fav_icon.png"
       type="image/x-icon"
     />
+    <link rel="canonical" href="https://keptofintech.com/pages/contactUs.html" />
+
     <link href="../style.css" rel="stylesheet" />
     <link
       rel="stylesheet"
@@ -264,8 +266,8 @@
     </section>
 
     <!-- CONTACT SECTION -->
-    <section class="md:pt-20 pt-12 relative">
-      <div class="md:max-w-[86%] mx-auto px-4 pt-10">
+    <section class=" md:pt-14 pt-6 relative">
+      <div class="md:max-w-[86%] mx-auto px-4">
         <h1 class="text-4xl md:text-5xl font-base text-center py-4">
           <span>Contact </span><span class="text-lime-300">Us</span>
         </h1>
@@ -273,7 +275,7 @@
         <div class="w-24 h-1 bg-neutral-800 mx-auto rounded-full mb-10"></div>
 
         <div
-          class="grid grid-cols-1 md:grid-cols-2 gap-10 bg-neutral-900/60 backdrop-blur-2xl border border-white/10 rounded-[2.5rem] p-4 md:p-8 shadow-2xl"
+          class="grid grid-cols-1 md:grid-cols-2 gap-10 bg-neutral-900/60 backdrop-blur-2xl border border-white/10 rounded-[2.5rem] p-10 shadow-2xl "
         >
           <!-- Left: Contact Form -->
           <div class="space-y-4 md:space-y-6">
@@ -355,6 +357,9 @@
           </div>
         </div>
       </div>
+
+      <!-- Footer -->
+
       <section class="md:pt-6 rounded-2xl bg-black">
         <div class="md:max-w-[86%] mx-auto px-4 py-10">
           <!-- Outer Black Wrapper (already chosen by you) -->
@@ -537,6 +542,18 @@
     <script>
       document.getElementById("currentYear").textContent =
         new Date().getFullYear();
+
+        const btn1 = document.getElementById("menuBtn");
+      const menu = document.getElementById("mobileMenu");
+
+      btn1.addEventListener("click", () => {
+        menu.classList.toggle("hidden");
+
+        // toggle icon (menu <-> close)
+        btn1.innerHTML = menu.classList.contains("hidden")
+          ? '<i class="ri-menu-fold-fill"></i>'
+          : '<i class="ri-menu-fold-2-fill"></i>';
+      });
     </script>
   </body>
 </html>
